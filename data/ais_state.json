@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-11-29T03:17:38+00:00",
+ "updated_utc": "2026-11-29T12:32:54+00:00",
  "source": "AISStream (aisstream.io)",
  "last_run": {
-  "time_utc": "2026-11-29T03:17:38+00:00",
-  "messages": 419,
-  "position_reports": 277,
+  "time_utc": "2026-11-29T12:32:54+00:00",
+  "messages": 368,
+  "position_reports": 261,
   "listen_seconds": 180
  },
  "vessels": {
@@ -59,9 +59,9 @@
    "status": 0,
    "status_text": "항해 중",
    "lat": 51.94893,
-   "lon": 4.14892,
+   "lon": 4.14894,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:20:16+00:00",
+   "last_seen_utc": "2026-11-29T12:31:17+00:00",
    "port": "로테르담항"
   },
   "246543000": {
@@ -152,10 +152,10 @@
    "name": "NEPTUNUS 10",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.95276,
-   "lon": 4.12532,
+   "lat": 51.95269,
+   "lon": 4.12525,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:23+00:00",
+   "last_seen_utc": "2026-11-29T12:32:04+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "HAVENWERK ROTTERDAM"
@@ -180,10 +180,10 @@
    "name": "KRVE 38",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.89118,
-   "lon": 4.31111,
-   "sog": 8,
-   "last_seen_utc": "2026-11-25T12:40:27+00:00",
+   "lat": 51.88395,
+   "lon": 4.3098,
+   "sog": 0.8,
+   "last_seen_utc": "2026-11-29T12:30:54+00:00",
    "port": "로테르담항",
    "ship_type": 99
   },
@@ -220,10 +220,10 @@
    "name": "BARRACUDA",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.9055,
-   "lon": 4.34582,
+   "lat": 51.90557,
+   "lon": 4.34578,
    "sog": 0,
-   "last_seen_utc": "2026-11-25T12:40:55+00:00",
+   "last_seen_utc": "2026-11-29T12:32:31+00:00",
    "port": "로테르담항",
    "ship_type": 37
   },
@@ -242,30 +242,16 @@
    "destination": "HARBOUR TUG",
    "imo": 9949340
   },
-  "244810765": {
-   "mmsi": "244810765",
-   "events": [],
-   "name": "ASSAM 2",
-   "ship_type": 37,
-   "destination": "RIJNHAVEN",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.91018,
-   "lon": 4.34434,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:50+00:00",
-   "port": "로테르담항"
-  },
   "244790539": {
    "mmsi": "244790539",
    "events": [],
    "name": "RVE 17",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.91755,
-   "lon": 4.20599,
+   "lat": 51.9493,
+   "lon": 4.1484,
    "sog": 0,
-   "last_seen_utc": "2026-11-25T22:27:15+00:00",
+   "last_seen_utc": "2026-11-29T12:32:10+00:00",
    "port": "로테르담항",
    "ship_type": 0,
    "destination": "GEULHAVEN"
@@ -290,10 +276,10 @@
    "name": "SOON LI 28",
    "status": 8,
    "status_text": "범주 중",
-   "lat": 1.28276,
-   "lon": 103.89381,
+   "lat": 1.28202,
+   "lon": 103.89246,
    "sog": 0.2,
-   "last_seen_utc": "2026-11-27T05:19:18+00:00",
+   "last_seen_utc": "2026-11-29T12:31:39+00:00",
    "port": "싱가포르항",
    "ship_type": 70,
    "destination": "SINGAPORE",
@@ -349,10 +335,10 @@
    "name": "VB EBRO",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.96145,
-   "lon": 4.14003,
-   "sog": 0,
-   "last_seen_utc": "2026-11-27T05:21:27+00:00",
+   "lat": 51.9614,
+   "lon": 4.14008,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:30:27+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "HARBOUR TUG",
@@ -364,10 +350,10 @@
    "name": "NEPTUNUS 9",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.87994,
-   "lon": 4.27383,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-25T12:42:17+00:00",
+   "lat": 51.87991,
+   "lon": 4.27377,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:29+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "HAVENWERK"
@@ -420,10 +406,10 @@
    "name": "STRANDWAY",
    "status": 3,
    "status_text": "조종 제한",
-   "lat": 51.97364,
-   "lon": 4.09601,
-   "sog": 1.9,
-   "last_seen_utc": "2026-11-26T04:21:25+00:00",
+   "lat": 52.0326,
+   "lon": 4.01409,
+   "sog": 10.4,
+   "last_seen_utc": "2026-11-29T12:31:58+00:00",
    "port": "로테르담항",
    "ship_type": 33,
    "destination": "ROTTERDAM",
@@ -471,10 +457,10 @@
    "name": "VB ROB",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.96308,
-   "lon": 4.131,
-   "sog": 6.2,
-   "last_seen_utc": "2026-11-29T03:15:07+00:00",
+   "lat": 51.96115,
+   "lon": 4.14065,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:25+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "ROTTERDAM",
@@ -486,10 +472,10 @@
    "name": "VB COURAGE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.97222,
-   "lon": 4.05107,
-   "sog": 0.4,
-   "last_seen_utc": "2026-11-29T03:17:10+00:00",
+   "lat": 51.95126,
+   "lon": 4.14451,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:10+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "HARBOR TOWAGE",
@@ -532,10 +518,10 @@
    "imo": 9496965,
    "status": 0,
    "status_text": "항해 중",
-   "lat": 52.0414,
-   "lon": 3.88566,
-   "sog": 0.8,
-   "last_seen_utc": "2026-11-28T07:37:00+00:00",
+   "lat": 52.04182,
+   "lon": 3.8889,
+   "sog": 0.5,
+   "last_seen_utc": "2026-11-29T12:30:47+00:00",
    "port": "로테르담항"
   },
   "244757000": {
@@ -560,10 +546,10 @@
    "imo": 9264166,
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.94785,
-   "lon": 4.12756,
+   "lat": 51.94783,
+   "lon": 4.12757,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:37+00:00",
+   "last_seen_utc": "2026-11-29T12:29:53+00:00",
    "port": "로테르담항"
   },
   "245385000": {
@@ -601,10 +587,10 @@
    "name": "PSAB",
    "status": 15,
    "status_text": "코드 15",
-   "lat": 1.27355,
-   "lon": 103.80134,
+   "lat": 1.27354,
+   "lon": 103.80137,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:21:06+00:00",
+   "last_seen_utc": "2026-11-29T12:30:57+00:00",
    "port": "싱가포르항",
    "ship_type": 99,
    "destination": "TEST HARBOR"
@@ -731,9 +717,9 @@
    "status": 0,
    "status_text": "항해 중",
    "lat": 51.87118,
-   "lon": 4.31077,
+   "lon": 4.31079,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:18:56+00:00",
+   "last_seen_utc": "2026-11-29T12:31:56+00:00",
    "port": "로테르담항",
    "ship_type": 54,
    "destination": "VERKEERSBEGELEIDING"
@@ -766,10 +752,10 @@
    "name": "IJMEER",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.97268,
-   "lon": 4.05013,
+   "lat": 51.97269,
+   "lon": 4.05016,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:36:32+00:00",
+   "last_seen_utc": "2026-11-29T12:32:23+00:00",
    "port": "로테르담항",
    "ship_type": 33,
    "destination": "AMAZONEHAVEN"
@@ -795,10 +781,10 @@
    "name": "VB REBEL",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.96135,
-   "lon": 4.14025,
+   "lat": 51.96139,
+   "lon": 4.14032,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:19:19+00:00",
+   "last_seen_utc": "2026-11-29T12:32:49+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "HARBOUR TUG",
@@ -837,10 +823,10 @@
    "name": "FAIRPLAY-61",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.97465,
-   "lon": 4.09303,
-   "sog": 4.4,
-   "last_seen_utc": "2026-11-29T03:16:53+00:00",
+   "lat": 51.9646,
+   "lon": 4.09293,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:32+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "ROTTERDAM",
@@ -852,10 +838,10 @@
    "name": "EPSHIP I",
    "status": 3,
    "status_text": "조종 제한",
-   "lat": 51.88615,
-   "lon": 4.28069,
+   "lat": 51.8862,
+   "lon": 4.28078,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:21:16+00:00",
+   "last_seen_utc": "2026-11-29T12:31:07+00:00",
    "port": "로테르담항",
    "ship_type": 33,
    "destination": "ROTTERDAM"
@@ -866,10 +852,10 @@
    "name": "INVOTIS VII",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.8818,
-   "lon": 4.2657,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:05+00:00",
+   "lat": 51.87919,
+   "lon": 4.29879,
+   "sog": 0.4,
+   "last_seen_utc": "2026-11-29T12:31:15+00:00",
    "port": "로테르담항",
    "ship_type": 79,
    "destination": "ROTTERDAM"
@@ -931,120 +917,6 @@
    "ship_type": 99,
    "destination": "ROTTERDAM HAVENWERK"
   },
-  "248744000": {
-   "mmsi": "248744000",
-   "events": [
-    {
-     "time_utc": "2026-10-15T11:19:47+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-17T06:06:03+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-20T12:04:09+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T06:01:43+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T11:43:28+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T17:04:22+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-24T09:04:49+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-24T19:27:06+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-27T10:26:07+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-31T16:18:37+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-07T09:11:42+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-12T18:52:39+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-14T09:21:35+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-24T06:55:21+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "YSALINE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.94314,
-   "lon": 4.17056,
-   "sog": 7.6,
-   "last_seen_utc": "2026-11-24T06:56:31+00:00",
-   "port": "로테르담항",
-   "ship_type": 79,
-   "destination": "NLRTM",
-   "imo": 9823364
-  },
   "245931000": {
    "mmsi": "245931000",
    "events": [
@@ -1066,10 +938,10 @@
    "name": "VB BRENT",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.96172,
-   "lon": 4.13967,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-29T03:16:54+00:00",
+   "lat": 51.92107,
+   "lon": 3.7451,
+   "sog": 0.5,
+   "last_seen_utc": "2026-11-29T12:32:35+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "NLRTM",
@@ -1081,10 +953,10 @@
    "name": "VB BEAGLE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.95137,
-   "lon": 4.14437,
+   "lat": 51.95973,
+   "lon": 4.07324,
    "sog": 0,
-   "last_seen_utc": "2026-11-26T04:21:59+00:00",
+   "last_seen_utc": "2026-11-29T12:31:59+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "imo": 9816359
@@ -1117,213 +989,16 @@
    "ship_type": 99,
    "destination": "PISTOOLHAVEN"
   },
-  "246657000": {
-   "mmsi": "246657000",
-   "events": [
-    {
-     "time_utc": "2026-10-15T23:01:35+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-16T06:19:12+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-16T16:33:54+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-16T22:46:14+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-17T17:04:46+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-17T21:42:19+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-19T11:12:12+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-20T01:13:15+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T20:32:46+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T23:35:18+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-23T17:50:57+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-25T23:12:58+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-26T14:10:50+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-27T10:27:43+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-27T20:38:27+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-29T09:51:56+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-01T22:21:34+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-03T02:14:59+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-06T02:19:27+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-06T22:21:35+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-07T09:13:20+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-11T00:36:21+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-13T07:12:39+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-13T21:56:17+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-14T02:18:23+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-21T19:46:47+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "DRACO (PILOT VESSEL)",
-   "ship_type": 50,
-   "destination": "HOEK VAN HOLLAND",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.97616,
-   "lon": 4.12502,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:55+00:00",
-   "port": "로테르담항"
-  },
   "245484000": {
    "mmsi": "245484000",
    "events": [],
    "name": "VB ROTTERDAM",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.93517,
-   "lon": 4.18448,
-   "sog": 0.7,
-   "last_seen_utc": "2026-11-29T03:16:53+00:00",
+   "lat": 51.96075,
+   "lon": 4.14148,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:34+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "ROTTERDAM",
@@ -1379,42 +1054,6 @@
    "port": "로테르담항",
    "ship_type": 79,
    "destination": "ROTTERDAM"
-  },
-  "244020615": {
-   "mmsi": "244020615",
-   "events": [
-    {
-     "time_utc": "2026-10-30T01:53:21+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-01T05:51:43+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-04T11:29:56+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "DAAN",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.88444,
-   "lon": 4.23105,
-   "sog": 6.4,
-   "last_seen_utc": "2026-11-24T06:56:35+00:00",
-   "port": "로테르담항",
-   "ship_type": 79,
-   "destination": "HUCKINGEN"
   },
   "244650090": {
    "mmsi": "244650090",
@@ -1529,10 +1168,10 @@
    "ship_type": 79,
    "status": 15,
    "status_text": "코드 15",
-   "lat": 51.95161,
-   "lon": 4.12027,
+   "lat": 51.95159,
+   "lon": 4.1203,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:19:08+00:00",
+   "last_seen_utc": "2026-11-29T12:30:15+00:00",
    "port": "로테르담항"
   },
   "244810692": {
@@ -1663,15 +1302,22 @@
      "to": "계류(접안)",
      "to_code": 5,
      "port": "로테르담항"
+    },
+    {
+     "time_utc": "2026-11-29T12:31:57+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
     }
    ],
    "name": "AQUA LIGERA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.8797,
-   "lon": 4.26849,
-   "sog": 0,
-   "last_seen_utc": "2026-11-27T05:21:06+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.95536,
+   "lon": 4.14439,
+   "sog": 2.7,
+   "last_seen_utc": "2026-11-29T12:31:57+00:00",
    "port": "로테르담항",
    "ship_type": 20,
    "destination": "WAALHAVEN PIER 1 ROT"
@@ -1822,7 +1468,7 @@
    "last_seen_utc": "2026-11-25T22:26:22+00:00",
    "port": "로테르담항",
    "ship_type": 50,
-   "destination": "B"
+   "destination": "M"
   },
   "244710126": {
    "mmsi": "244710126",
@@ -1852,147 +1498,6 @@
    "ship_type": 52,
    "destination": "ROTTERDAM",
    "imo": 9210995
-  },
-  "244790866": {
-   "mmsi": "244790866",
-   "events": [
-    {
-     "time_utc": "2026-10-19T17:46:07+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-20T06:32:47+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-20T16:54:06+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T06:03:14+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T23:34:00+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-23T07:25:12+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-26T23:51:21+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-28T13:29:50+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-28T19:06:07+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-29T09:49:26+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-29T16:52:06+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-30T20:06:20+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-03T02:12:57+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-04T11:30:39+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-09T20:40:56+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-17T09:08:17+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-19T00:17:47+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-20T16:03:57+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "ZWARTE ZEE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.871,
-   "lon": 4.32968,
-   "sog": 0.3,
-   "last_seen_utc": "2026-11-24T06:57:13+00:00",
-   "port": "로테르담항",
-   "ship_type": 79,
-   "destination": "STEURGAT"
   },
   "244750887": {
    "mmsi": "244750887",
@@ -2030,9 +1535,9 @@
    "status": 0,
    "status_text": "항해 중",
    "lat": 51.89304,
-   "lon": 4.28569,
+   "lon": 4.28574,
    "sog": 0.1,
-   "last_seen_utc": "2026-11-29T03:15:35+00:00",
+   "last_seen_utc": "2026-11-29T12:32:15+00:00",
    "port": "로테르담항",
    "ship_type": 33,
    "destination": "246000"
@@ -2178,10 +1683,10 @@
    "name": "STL T6",
    "status": 8,
    "status_text": "범주 중",
-   "lat": 1.28157,
-   "lon": 103.88913,
+   "lat": 1.28172,
+   "lon": 103.88921,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:06+00:00",
+   "last_seen_utc": "2026-11-29T12:32:11+00:00",
    "port": "싱가포르항",
    "ship_type": 75,
    "destination": "PEBGA",
@@ -2209,147 +1714,6 @@
    "ship_type": 52,
    "destination": "RTM NL",
    "imo": 9817250
-  },
-  "244670293": {
-   "mmsi": "244670293",
-   "events": [
-    {
-     "time_utc": "2026-10-16T16:32:36+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-17T10:37:32+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-17T17:05:19+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-21T07:30:13+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-22T23:35:37+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-23T07:23:31+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-27T04:53:53+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-10-31T16:20:30+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-02T01:48:02+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-05T15:48:39+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-08T22:26:36+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-09T09:40:20+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-10T11:41:47+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-13T07:11:33+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-14T16:05:49+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-17T09:06:04+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-19T00:17:05+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-24T06:54:52+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "TNB PRIDE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.91803,
-   "lon": 4.20773,
-   "sog": 0.5,
-   "last_seen_utc": "2026-11-24T06:57:02+00:00",
-   "port": "로테르담항",
-   "ship_type": 89,
-   "destination": "MAASVLAKTE EUROPAHAV"
   },
   "244670114": {
    "mmsi": "244670114",
@@ -2472,10 +1836,10 @@
    "name": "VB GINGER",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.95997,
-   "lon": 4.01002,
+   "lat": 51.95965,
+   "lon": 4.05745,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:28+00:00",
+   "last_seen_utc": "2026-11-29T12:32:19+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "NLRTM",
@@ -2497,7 +1861,7 @@
    "lat": 51.96198,
    "lon": 4.13754,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:57+00:00",
+   "last_seen_utc": "2026-11-29T12:31:37+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "ROTTERDAM"
@@ -2620,10 +1984,10 @@
    "destination": "DEEND03940",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.94947,
-   "lon": 4.14873,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-27T05:21:05+00:00",
+   "lat": 51.86742,
+   "lon": 4.32298,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:34+00:00",
    "port": "로테르담항"
   },
   "378289000": {
@@ -2778,15 +2142,22 @@
      "to": "계류(접안)",
      "to_code": 5,
      "port": "로테르담항"
+    },
+    {
+     "time_utc": "2026-11-29T12:29:57+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
     }
    ],
    "name": "SC ROOS",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.91728,
-   "lon": 4.24832,
-   "sog": 0,
-   "last_seen_utc": "2026-11-27T05:20:54+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.91559,
+   "lon": 4.24472,
+   "sog": 9.3,
+   "last_seen_utc": "2026-11-29T12:29:57+00:00",
    "port": "로테르담항",
    "ship_type": 53,
    "destination": "RTM ANCHORAGE"
@@ -2920,10 +2291,10 @@
    "name": "INVOTIS X",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.88267,
-   "lon": 4.26368,
+   "lat": 51.88266,
+   "lon": 4.26374,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:36:01+00:00",
+   "last_seen_utc": "2026-11-29T12:30:32+00:00",
    "port": "로테르담항",
    "ship_type": 79,
    "destination": "ROTTERDAM"
@@ -3702,7 +3073,7 @@
    "events": [],
    "name": "VEENDAM",
    "ship_type": 90,
-   "destination": "ROTTERDAM 1E PETROHA",
+   "destination": "MANNHEIM",
    "status": 5,
    "status_text": "계류(접안)",
    "lat": 51.88675,
@@ -3850,10 +3221,10 @@
    "name": "MARLINA",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.85503,
-   "lon": 4.33633,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:08+00:00",
+   "lat": 51.85506,
+   "lon": 4.33631,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:38+00:00",
    "port": "로테르담항",
    "ship_type": 90,
    "destination": "SPIJKENISSE"
@@ -4043,10 +3414,10 @@
    "name": "NIXE",
    "status": 15,
    "status_text": "코드 15",
-   "lat": 51.91688,
-   "lon": 4.24782,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:14+00:00",
+   "lat": 51.95273,
+   "lon": 4.128,
+   "sog": 1.1,
+   "last_seen_utc": "2026-11-29T12:31:37+00:00",
    "port": "로테르담항",
    "ship_type": 0
   },
@@ -4112,35 +3483,6 @@
    "ship_type": 70,
    "destination": "SINGAPORE",
    "imo": 9735165
-  },
-  "205590590": {
-   "mmsi": "205590590",
-   "events": [
-    {
-     "time_utc": "2026-11-14T20:39:48+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-24T06:56:48+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "GERONIMO",
-   "ship_type": 80,
-   "destination": "ROTTERDAM 3E PETROHA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.88001,
-   "lon": 4.26969,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:48+00:00",
-   "port": "로테르담항"
   },
   "244750585": {
    "mmsi": "244750585",
@@ -4282,105 +3624,6 @@
    "name": "CARPE NOCTEM",
    "ship_type": 80,
    "destination": "ROTTERDAM  EXXONMOB"
-  },
-  "244660401": {
-   "mmsi": "244660401",
-   "events": [
-    {
-     "time_utc": "2026-11-01T05:53:11+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-01T22:21:06+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-05T15:47:13+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-06T09:49:07+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-08T22:27:11+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-09T20:39:40+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-11T21:53:30+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-15T15:38:50+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-16T00:20:53+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-19T17:17:59+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-21T03:55:15+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-21T19:45:17+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "VALERIAN",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.87192,
-   "lon": 4.31236,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:37+00:00",
-   "port": "로테르담항",
-   "ship_type": 80,
-   "destination": "ROTTERDAM CALANDKANA"
   },
   "563283300": {
    "mmsi": "563283300",
@@ -4600,49 +3843,6 @@
    "ship_type": 80,
    "destination": "ROTTERDAM 7E PETROHA"
   },
-  "244650759": {
-   "mmsi": "244650759",
-   "events": [
-    {
-     "time_utc": "2026-10-31T11:11:29+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-04T18:53:02+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-05T07:21:31+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-14T20:41:36+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "HELENA",
-   "ship_type": 79,
-   "destination": "VENLO",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.95111,
-   "lon": 4.07519,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:10+00:00",
-   "port": "로테르담항"
-  },
   "244012151": {
    "mmsi": "244012151",
    "events": [],
@@ -4729,7 +3929,14 @@
    "name": "SONGA TRITON",
    "ship_type": 89,
    "destination": "ROTTERDAM",
-   "imo": 9580962
+   "imo": 9580962,
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95929,
+   "lon": 4.07361,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:22+00:00",
+   "port": "로테르담항"
   },
   "244710173": {
    "mmsi": "244710173",
@@ -4950,71 +4157,6 @@
    "ship_type": 80,
    "destination": "DEURGANCKDOK"
   },
-  "563251100": {
-   "mmsi": "563251100",
-   "events": [
-    {
-     "time_utc": "2026-11-06T09:49:48+00:00",
-     "from": "항해 중",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-10T03:28:08+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-12T02:53:10+00:00",
-     "from": "항해 중",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-15T07:47:29+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-18T18:00:19+00:00",
-     "from": "항해 중",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-22T00:17:17+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-24T06:55:24+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "싱가포르항"
-    }
-   ],
-   "name": "EM NIKITA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 1.28331,
-   "lon": 104.01013,
-   "sog": 7.6,
-   "last_seen_utc": "2026-11-24T06:55:24+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "AEPB-SG",
-   "imo": 1027134
-  },
   "205432590": {
    "mmsi": "205432590",
    "events": [],
@@ -5065,10 +4207,10 @@
    "name": "P93",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.89301,
-   "lon": 4.23058,
-   "sog": 0,
-   "last_seen_utc": "2026-11-28T07:36:31+00:00",
+   "lat": 51.95376,
+   "lon": 4.14787,
+   "sog": 10.5,
+   "last_seen_utc": "2026-11-29T12:30:38+00:00",
    "port": "로테르담항",
    "ship_type": 99
   },
@@ -5218,26 +4360,11 @@
    "name": "HY PARTNER",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.24061,
-   "lon": 103.80337,
-   "sog": 0.5,
-   "last_seen_utc": "2026-11-29T03:16:46+00:00",
+   "lat": 1.30165,
+   "lon": 104.05317,
+   "sog": 2.4,
+   "last_seen_utc": "2026-11-29T12:31:43+00:00",
    "port": "싱가포르항"
-  },
-  "564526000": {
-   "mmsi": "564526000",
-   "events": [],
-   "name": "EVER BEST",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.29896,
-   "lon": 103.9551,
-   "sog": 3.2,
-   "last_seen_utc": "2026-11-24T06:54:54+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "AEPB",
-   "imo": 9704893
   },
   "563057800": {
    "mmsi": "563057800",
@@ -5382,10 +4509,10 @@
    "name": "CARTWHEEL",
    "status": 8,
    "status_text": "범주 중",
-   "lat": 1.26729,
-   "lon": 103.90002,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-25T22:27:55+00:00",
+   "lat": 1.27059,
+   "lon": 103.89934,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:48+00:00",
    "port": "싱가포르항",
    "ship_type": 70,
    "destination": "SG SIN,PEBGA",
@@ -5838,10 +4965,10 @@
    "name": "DEBONAIR",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.28905,
-   "lon": 104.02761,
-   "sog": 1.6,
-   "last_seen_utc": "2026-11-24T06:57:35+00:00",
+   "lat": 1.21799,
+   "lon": 103.86274,
+   "sog": 4,
+   "last_seen_utc": "2026-11-29T12:30:51+00:00",
    "port": "싱가포르항",
    "ship_type": 87,
    "destination": "AEPB/C",
@@ -5862,21 +4989,6 @@
    "ship_type": 74,
    "destination": "THLCH",
    "imo": 9689615
-  },
-  "525119148": {
-   "mmsi": "525119148",
-   "events": [],
-   "name": "TB BUANA ALPHA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.15409,
-   "lon": 103.96587,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:59+00:00",
-   "port": "싱가포르항",
-   "ship_type": 52,
-   "destination": "B A T A M",
-   "imo": 9892729
   },
   "244051268": {
    "mmsi": "244051268",
@@ -5915,10 +5027,10 @@
    "imo": 9274630,
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.17995,
-   "lon": 103.93931,
-   "sog": 0,
-   "last_seen_utc": "2026-11-25T12:40:23+00:00",
+   "lat": 1.18241,
+   "lon": 103.94193,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:31:06+00:00",
    "port": "싱가포르항"
   },
   "563142000": {
@@ -6149,10 +5261,10 @@
    "name": "CLEANSEAS FRIENDLY",
    "status": 8,
    "status_text": "범주 중",
-   "lat": 1.26122,
-   "lon": 103.91478,
+   "lat": 1.29268,
+   "lon": 103.93438,
    "sog": 0,
-   "last_seen_utc": "2026-11-26T04:21:29+00:00",
+   "last_seen_utc": "2026-11-29T12:31:10+00:00",
    "port": "싱가포르항"
   },
   "210730000": {
@@ -6777,9 +5889,9 @@
    "status": 15,
    "status_text": "코드 15",
    "lat": 1.18765,
-   "lon": 104.02196,
+   "lon": 104.02197,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:28+00:00",
+   "last_seen_utc": "2026-11-29T12:31:01+00:00",
    "port": "싱가포르항",
    "ship_type": 0
   },
@@ -6910,7 +6022,7 @@
    "events": [],
    "name": "SOLANO",
    "ship_type": 80,
-   "destination": "OCI TERMINAL EUROPOO"
+   "destination": "OCI STEIN"
   },
   "269057091": {
    "mmsi": "269057091",
@@ -7003,15 +6115,22 @@
      "to": "계류(접안)",
      "to_code": 5,
      "port": "싱가포르항"
+    },
+    {
+     "time_utc": "2026-11-29T12:30:18+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "싱가포르항"
     }
    ],
    "name": "HY JADE",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 1.27288,
-   "lon": 103.9607,
-   "sog": 0.4,
-   "last_seen_utc": "2026-11-26T04:20:05+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.23627,
+   "lon": 103.89303,
+   "sog": 0.3,
+   "last_seen_utc": "2026-11-29T12:30:18+00:00",
    "port": "싱가포르항",
    "ship_type": 80,
    "destination": "AEPA",
@@ -7136,10 +6255,10 @@
    "name": "MARINE PARADE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.29206,
-   "lon": 103.93297,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-29T03:16:09+00:00",
+   "lat": 1.28,
+   "lon": 103.9434,
+   "sog": 0.3,
+   "last_seen_utc": "2026-11-29T12:30:25+00:00",
    "port": "싱가포르항",
    "ship_type": 83,
    "destination": "AEBB",
@@ -7332,29 +6451,6 @@
    "destination": "NLRTM",
    "imo": 9754410
   },
-  "311062900": {
-   "mmsi": "311062900",
-   "events": [
-    {
-     "time_utc": "2026-11-16T07:13:53+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "PRIDE OF HULL",
-   "ship_type": 62,
-   "destination": "ROTT-HULL-ROTT",
-   "imo": 9208629,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 52.00174,
-   "lon": 4.00034,
-   "sog": 18.1,
-   "last_seen_utc": "2026-11-24T06:57:33+00:00",
-   "port": "로테르담항"
-  },
   "259111000": {
    "mmsi": "259111000",
    "events": [],
@@ -7417,20 +6513,6 @@
    "ship_type": 56,
    "destination": "PT VAN OORD BATAM",
    "imo": 9524504
-  },
-  "244700312": {
-   "mmsi": "244700312",
-   "events": [],
-   "name": "MICHAELANGELO",
-   "ship_type": 79,
-   "destination": "DINTELHAVEN",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.89213,
-   "lon": 4.3306,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:52+00:00",
-   "port": "로테르담항"
   },
   "249654000": {
    "mmsi": "249654000",
@@ -7514,15 +6596,22 @@
      "to": "항해 중",
      "to_code": 0,
      "port": "로테르담항"
+    },
+    {
+     "time_utc": "2026-11-29T12:29:58+00:00",
+     "from": "항해 중",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "로테르담항"
     }
    ],
    "name": "BORELLI",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.958,
-   "lon": 4.04559,
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.94404,
+   "lon": 4.04343,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:20+00:00",
+   "last_seen_utc": "2026-11-29T12:29:58+00:00",
    "port": "로테르담항",
    "ship_type": 79,
    "destination": "NL BE NL"
@@ -7668,10 +6757,10 @@
    "name": "GOLDEN CENTAURUS",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.28817,
-   "lon": 103.94608,
+   "lat": 1.28886,
+   "lon": 103.94806,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:01+00:00",
+   "last_seen_utc": "2026-11-29T12:32:01+00:00",
    "port": "싱가포르항",
    "ship_type": 80,
    "destination": "AESPA",
@@ -7729,10 +6818,10 @@
    "name": "ALOHA",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.88216,
-   "lon": 4.27299,
+   "lat": 51.88678,
+   "lon": 4.32208,
    "sog": 0,
-   "last_seen_utc": "2026-11-25T12:42:13+00:00",
+   "last_seen_utc": "2026-11-29T12:31:35+00:00",
    "port": "로테르담항",
    "ship_type": 20,
    "destination": "ROTTERDAM"
@@ -7805,15 +6894,22 @@
      "to": "묘박(정박지 대기)",
      "to_code": 1,
      "port": "싱가포르항"
+    },
+    {
+     "time_utc": "2026-11-29T12:31:05+00:00",
+     "from": "묘박(정박지 대기)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "싱가포르항"
     }
    ],
    "name": "STRAITS WISDOM",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.2957,
-   "lon": 103.98535,
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.27908,
+   "lon": 103.73714,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:47+00:00",
+   "last_seen_utc": "2026-11-29T12:32:43+00:00",
    "port": "싱가포르항",
    "ship_type": 80,
    "destination": "OCHV 5",
@@ -8352,10 +7448,10 @@
    "destination": "ROTTERDAM",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.86747,
-   "lon": 4.3214,
+   "lat": 51.86749,
+   "lon": 4.32145,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:38:13+00:00",
+   "last_seen_utc": "2026-11-29T12:32:02+00:00",
    "port": "로테르담항"
   },
   "352644000": {
@@ -8398,20 +7494,6 @@
    "destination": "SGSIN",
    "imo": 9881938
   },
-  "244830522": {
-   "mmsi": "244830522",
-   "events": [],
-   "name": "SUYDERSEE",
-   "ship_type": 79,
-   "destination": "URK",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.89392,
-   "lon": 4.33753,
-   "sog": 5.1,
-   "last_seen_utc": "2026-11-24T06:56:19+00:00",
-   "port": "로테르담항"
-  },
   "413976000": {
    "mmsi": "413976000",
    "events": [],
@@ -8419,20 +7501,6 @@
    "ship_type": 80,
    "destination": "SINGAPORE",
    "imo": 9417189
-  },
-  "244830301": {
-   "mmsi": "244830301",
-   "events": [],
-   "name": "VEJA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.95046,
-   "lon": 4.0706,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:07+00:00",
-   "port": "로테르담항",
-   "ship_type": 79,
-   "destination": "OOSTERHOUT CONT TERM"
   },
   "244690904": {
    "mmsi": "244690904",
@@ -8478,10 +7546,10 @@
    "destination": "OOSTERHOUT",
    "status": 8,
    "status_text": "범주 중",
-   "lat": 51.85346,
-   "lon": 4.34367,
+   "lat": 51.85345,
+   "lon": 4.34366,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:17+00:00",
+   "last_seen_utc": "2026-11-29T12:32:38+00:00",
    "port": "로테르담항"
   },
   "244191618": {
@@ -8534,10 +7602,10 @@
    "name": "KRVE 45",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.89665,
-   "lon": 4.33836,
-   "sog": 7.6,
-   "last_seen_utc": "2026-11-29T03:16:38+00:00",
+   "lat": 51.88775,
+   "lon": 4.34492,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:31:49+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "OVERAL"
@@ -8598,10 +7666,10 @@
    "name": "EPSHIP IV",
    "status": 3,
    "status_text": "조종 제한",
-   "lat": 51.88939,
-   "lon": 4.27677,
+   "lat": 51.88918,
+   "lon": 4.27647,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:35+00:00",
+   "last_seen_utc": "2026-11-29T12:32:31+00:00",
    "port": "로테르담항",
    "ship_type": 33,
    "destination": "ROTTERDAM"
@@ -8718,21 +7786,6 @@
    "ship_type": 70,
    "destination": "SG SIN PEBG B",
    "imo": 9906465
-  },
-  "564462000": {
-   "mmsi": "564462000",
-   "events": [],
-   "name": "ALPHA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.28467,
-   "lon": 103.99982,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:54+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "AEPB",
-   "imo": 9515163
   },
   "244090348": {
    "mmsi": "244090348",
@@ -8851,10 +7904,10 @@
    "name": "TORNADO",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.91936,
-   "lon": 4.25005,
+   "lat": 51.91935,
+   "lon": 4.25011,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:35+00:00",
+   "last_seen_utc": "2026-11-29T12:30:28+00:00",
    "port": "로테르담항",
    "ship_type": 79,
    "destination": "ROTTERDAM-TILBURG"
@@ -8882,10 +7935,10 @@
    "destination": "DORMAGEN  DORMAGEN",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.88926,
-   "lon": 4.31669,
+   "lat": 51.88912,
+   "lon": 4.31682,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:20:04+00:00",
+   "last_seen_utc": "2026-11-29T12:32:05+00:00",
    "port": "로테르담항"
   },
   "538011276": {
@@ -9100,7 +8153,7 @@
    ],
    "name": "SC RUBY",
    "ship_type": 53,
-   "destination": "ANCHORAGE SERVICES",
+   "destination": "RTM ANCH.SERVICES",
    "status": 5,
    "status_text": "계류(접안)",
    "lat": 51.91707,
@@ -9153,15 +8206,22 @@
      "to": "계류(접안)",
      "to_code": 5,
      "port": "로테르담항"
+    },
+    {
+     "time_utc": "2026-11-29T12:30:35+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
     }
    ],
    "name": "CLEAN SEAS 2",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.88485,
-   "lon": 4.2346,
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.95432,
+   "lon": 3.99439,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:20:18+00:00",
+   "last_seen_utc": "2026-11-29T12:32:43+00:00",
    "port": "로테르담항",
    "ship_type": 79
   },
@@ -9171,20 +8231,6 @@
    "name": "BASILEA",
    "ship_type": 79,
    "imo": 2326627
-  },
-  "269057153": {
-   "mmsi": "269057153",
-   "events": [],
-   "name": "ISABELLE",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.8848,
-   "lon": 4.29172,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:21+00:00",
-   "port": "로테르담항",
-   "ship_type": 80,
-   "destination": "CHEMIEHAVEN"
   },
   "538008912": {
    "mmsi": "538008912",
@@ -9412,7 +8458,7 @@
    "lat": 51.87166,
    "lon": 4.31063,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:12+00:00",
+   "last_seen_utc": "2026-11-29T12:32:13+00:00",
    "port": "로테르담항",
    "ship_type": 79,
    "destination": "ROTTERDAMPPPPPPPPPP"
@@ -9455,50 +8501,6 @@
    "ship_type": 71,
    "destination": "NLRTM>ESALG",
    "imo": 9632117
-  },
-  "247482400": {
-   "mmsi": "247482400",
-   "events": [
-    {
-     "time_utc": "2026-11-15T20:35:02+00:00",
-     "from": "계류(접안)",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-16T07:14:35+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-19T07:52:36+00:00",
-     "from": "항해 중",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-24T06:57:14+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "LADY BERTA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.94245,
-   "lon": 4.18818,
-   "sog": 7.5,
-   "last_seen_utc": "2026-11-24T06:57:14+00:00",
-   "port": "로테르담항",
-   "ship_type": 80,
-   "destination": "NLRTM",
-   "imo": 9883259
   },
   "205533990": {
    "mmsi": "205533990",
@@ -9580,10 +8582,10 @@
    "name": "RWS 70",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.92125,
-   "lon": 4.24842,
+   "lat": 51.92118,
+   "lon": 4.24852,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:00+00:00",
+   "last_seen_utc": "2026-11-29T12:30:20+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "AMSTERDAM",
@@ -9956,10 +8958,10 @@
    "imo": 9088768,
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.28159,
-   "lon": 103.89848,
+   "lat": 1.28128,
+   "lon": 103.89737,
    "sog": 0,
-   "last_seen_utc": "2026-11-25T03:00:10+00:00",
+   "last_seen_utc": "2026-11-29T12:31:06+00:00",
    "port": "싱가포르항"
   },
   "211186690": {
@@ -10510,7 +9512,14 @@
    "events": [],
    "name": "MIRA",
    "ship_type": 79,
-   "destination": "MONSIN"
+   "destination": "MONSIN",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.91558,
+   "lon": 4.18187,
+   "sog": 5,
+   "last_seen_utc": "2026-11-29T12:32:35+00:00",
+   "port": "로테르담항"
   },
   "668116586": {
    "mmsi": "668116586",
@@ -10788,15 +9797,22 @@
      "to": "계류(접안)",
      "to_code": 5,
      "port": "로테르담항"
+    },
+    {
+     "time_utc": "2026-11-29T12:30:27+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
     }
    ],
    "name": "MARCO POLO",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.93912,
-   "lon": 3.98148,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:20+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.97712,
+   "lon": 4.01634,
+   "sog": 8.7,
+   "last_seen_utc": "2026-11-29T12:30:37+00:00",
    "port": "로테르담항",
    "ship_type": 0,
    "destination": "MAASVLAKTE"
@@ -10921,9 +9937,9 @@
    "status": 0,
    "status_text": "항해 중",
    "lat": 51.96185,
-   "lon": 4.13918,
+   "lon": 4.13921,
    "sog": 0,
-   "last_seen_utc": "2026-11-26T04:20:43+00:00",
+   "last_seen_utc": "2026-11-29T12:31:23+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "HAVENGEBIED R'DAM"
@@ -11277,19 +10293,6 @@
    "ship_type": 79,
    "destination": "DINTELHAVEN"
   },
-  "244820279": {
-   "mmsi": "244820279",
-   "events": [],
-   "name": "GERO B",
-   "ship_type": 79,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.88036,
-   "lon": 4.24537,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:09+00:00",
-   "port": "로테르담항"
-  },
   "431878000": {
    "mmsi": "431878000",
    "events": [],
@@ -11328,10 +10331,10 @@
    "name": "SEA GULL",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.27029,
-   "lon": 103.85453,
+   "lat": 1.27062,
+   "lon": 103.85469,
    "sog": 0,
-   "last_seen_utc": "2026-11-24T06:54:41+00:00",
+   "last_seen_utc": "2026-11-29T12:31:49+00:00",
    "port": "싱가포르항"
   },
   "244731659": {
@@ -11413,10 +10416,10 @@
    "name": "MULTI-SURVEY 4",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.97736,
-   "lon": 4.12191,
+   "lat": 51.97734,
+   "lon": 4.12189,
    "sog": 102.3,
-   "last_seen_utc": "2026-11-29T03:15:28+00:00",
+   "last_seen_utc": "2026-11-29T12:31:18+00:00",
    "port": "로테르담항",
    "ship_type": 33,
    "destination": "SURVEY"
@@ -11582,36 +10585,6 @@
    "last_seen_utc": "2026-11-26T04:21:11+00:00",
    "port": "싱가포르항"
   },
-  "255916282": {
-   "mmsi": "255916282",
-   "events": [
-    {
-     "time_utc": "2026-11-19T23:46:43+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    },
-    {
-     "time_utc": "2026-11-24T06:55:58+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "FRECCIAMARE",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.88107,
-   "lon": 4.34838,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:58+00:00",
-   "port": "로테르담항",
-   "ship_type": 80,
-   "destination": "NLRTM",
-   "imo": 9445370
-  },
   "205577790": {
    "mmsi": "205577790",
    "events": [],
@@ -11708,7 +10681,14 @@
    "events": [],
    "name": "IDUNA",
    "ship_type": 80,
-   "destination": "ROTTERDAM"
+   "destination": "ROTTERDAM",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.88854,
+   "lon": 4.31774,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:40+00:00",
+   "port": "로테르담항"
   },
   "244660392": {
    "mmsi": "244660392",
@@ -11723,28 +10703,6 @@
    "port": "로테르담항",
    "ship_type": 80,
    "destination": "SGRAVENDEEL"
-  },
-  "244700448": {
-   "mmsi": "244700448",
-   "events": [
-    {
-     "time_utc": "2026-11-22T15:38:46+00:00",
-     "from": "계류(접안)",
-     "to": "범주 중",
-     "to_code": 8,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "NJORD",
-   "ship_type": 0,
-   "destination": "ANTWERPEN",
-   "status": 8,
-   "status_text": "범주 중",
-   "lat": 51.87837,
-   "lon": 4.24708,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:54:45+00:00",
-   "port": "로테르담항"
   },
   "205563690": {
    "mmsi": "205563690",
@@ -11768,10 +10726,10 @@
    "ship_type": 79,
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.88167,
-   "lon": 4.26421,
-   "sog": 0,
-   "last_seen_utc": "2026-11-26T04:22:37+00:00",
+   "lat": 51.88175,
+   "lon": 4.26521,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:14+00:00",
    "port": "로테르담항"
   },
   "244700625": {
@@ -11782,10 +10740,10 @@
    "destination": "MAASHAVEN",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.92093,
-   "lon": 4.25181,
+   "lat": 51.921,
+   "lon": 4.25183,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:36:48+00:00",
+   "last_seen_utc": "2026-11-29T12:32:08+00:00",
    "port": "로테르담항"
   },
   "636018984": {
@@ -11817,10 +10775,10 @@
    "name": "EVERMORE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.21145,
-   "lon": 103.86062,
-   "sog": 3.9,
-   "last_seen_utc": "2026-11-25T22:27:31+00:00",
+   "lat": 1.28727,
+   "lon": 103.9738,
+   "sog": 0.4,
+   "last_seen_utc": "2026-11-29T12:31:17+00:00",
    "port": "싱가포르항"
   },
   "525108006": {
@@ -11874,26 +10832,6 @@
    "name": "NAZAR",
    "ship_type": 80,
    "destination": "ROTTERDAM MERWEHAVEN"
-  },
-  "466012000": {
-   "mmsi": "466012000",
-   "events": [
-    {
-     "time_utc": "2026-11-21T19:46:13+00:00",
-     "from": "계류(접안)",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "싱가포르항"
-    }
-   ],
-   "name": "SIDRA QATAR",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.16259,
-   "lon": 103.94891,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:43+00:00",
-   "port": "싱가포르항"
   },
   "244315946": {
    "mmsi": "244315946",
@@ -11972,28 +10910,14 @@
    "name": "FAIRPLAY I",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.97493,
-   "lon": 4.09289,
-   "sog": 4.3,
-   "last_seen_utc": "2026-11-29T03:17:33+00:00",
+   "lat": 51.96381,
+   "lon": 4.09581,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:33+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "HARBOUR TOWAGE RDAM",
    "imo": 9365128
-  },
-  "244770901": {
-   "mmsi": "244770901",
-   "events": [],
-   "name": "REINIE",
-   "ship_type": 0,
-   "destination": "ROTTERDAM 3E PETROHA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.86722,
-   "lon": 4.31761,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:31+00:00",
-   "port": "로테르담항"
   },
   "636023082": {
    "mmsi": "636023082",
@@ -12041,15 +10965,22 @@
      "to": "계류(접안)",
      "to_code": 5,
      "port": "싱가포르항"
+    },
+    {
+     "time_utc": "2026-11-29T12:32:20+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "싱가포르항"
     }
    ],
    "name": "ARUNDINA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 1.28485,
-   "lon": 103.73084,
-   "sog": 0,
-   "last_seen_utc": "2026-11-28T07:38:39+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.2372,
+   "lon": 103.89467,
+   "sog": 0.3,
+   "last_seen_utc": "2026-11-29T12:32:20+00:00",
    "port": "싱가포르항"
   },
   "636025043": {
@@ -12069,10 +11000,10 @@
    "imo": 8434116,
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.91742,
-   "lon": 4.24845,
+   "lat": 51.91741,
+   "lon": 4.24846,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:26+00:00",
+   "last_seen_utc": "2026-11-29T12:32:25+00:00",
    "port": "로테르담항"
   },
   "244700530": {
@@ -12147,36 +11078,6 @@
    "last_seen_utc": "2026-11-25T03:00:54+00:00",
    "port": "싱가포르항"
   },
-  "525103009": {
-   "mmsi": "525103009",
-   "events": [
-    {
-     "time_utc": "2026-11-19T07:52:20+00:00",
-     "from": "항해 중",
-     "to": "묘박(정박지 대기)",
-     "to_code": 1,
-     "port": "싱가포르항"
-    },
-    {
-     "time_utc": "2026-11-23T22:55:38+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "싱가포르항"
-    }
-   ],
-   "name": "HIGH STANDARD",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.19408,
-   "lon": 103.98407,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:16+00:00",
-   "port": "싱가포르항",
-   "ship_type": 82,
-   "destination": "SGSIN PEBGC",
-   "imo": 9365489
-  },
   "477262200": {
    "mmsi": "477262200",
    "events": [],
@@ -12184,29 +11085,6 @@
    "ship_type": 70,
    "destination": "SGSIN PJSB",
    "imo": 9330305
-  },
-  "257086660": {
-   "mmsi": "257086660",
-   "events": [
-    {
-     "time_utc": "2026-11-24T06:57:02+00:00",
-     "from": "계류(접안)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "FJORDSTRAUM",
-   "ship_type": 82,
-   "destination": "NL RTM",
-   "imo": 9114763,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.93759,
-   "lon": 4.06945,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:02+00:00",
-   "port": "로테르담항"
   },
   "244750137": {
    "mmsi": "244750137",
@@ -12230,20 +11108,6 @@
    "ship_type": 37,
    "destination": "SINGAPORE",
    "imo": 9832145
-  },
-  "211404140": {
-   "mmsi": "211404140",
-   "events": [],
-   "name": "BALTIMORE",
-   "ship_type": 89,
-   "destination": "ROTTERDAM BOTLEK  TE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.85665,
-   "lon": 4.34202,
-   "sog": 6.7,
-   "last_seen_utc": "2026-11-24T06:55:08+00:00",
-   "port": "로테르담항"
   },
   "244630606": {
    "mmsi": "244630606",
@@ -12337,10 +11201,10 @@
    "imo": 9628790,
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.21595,
-   "lon": 103.818,
-   "sog": 0.4,
-   "last_seen_utc": "2026-11-29T03:15:37+00:00",
+   "lat": 1.2708,
+   "lon": 103.89349,
+   "sog": 5,
+   "last_seen_utc": "2026-11-29T12:32:48+00:00",
    "port": "싱가포르항"
   },
   "636019630": {
@@ -12432,18 +11296,6 @@
    "name": "ANTARES",
    "ship_type": 80,
    "destination": "ROTTERDAM 3E PETROHA"
-  },
-  "457504000": {
-   "mmsi": "457504000",
-   "events": [],
-   "name": "CONFIDENCE",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.15512,
-   "lon": 103.97912,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:59+00:00",
-   "port": "싱가포르항"
   },
   "218854000": {
    "mmsi": "218854000",
@@ -12779,21 +11631,6 @@
    "destination": "SGSIN",
    "imo": 9321031
   },
-  "244870287": {
-   "mmsi": "244870287",
-   "events": [],
-   "name": "A2B FUTURE",
-   "ship_type": 71,
-   "destination": "GBTIL",
-   "imo": 9122241,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.96243,
-   "lon": 4.14774,
-   "sog": 8.2,
-   "last_seen_utc": "2026-11-24T06:56:54+00:00",
-   "port": "로테르담항"
-  },
   "563182900": {
    "mmsi": "563182900",
    "events": [],
@@ -12888,26 +11725,6 @@
    "last_seen_utc": "2026-11-25T22:28:57+00:00",
    "port": "싱가포르항"
   },
-  "538012120": {
-   "mmsi": "538012120",
-   "events": [
-    {
-     "time_utc": "2026-11-24T06:55:21+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "싱가포르항"
-    }
-   ],
-   "name": "MAERSK NADI",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 1.27088,
-   "lon": 103.7852,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:21+00:00",
-   "port": "싱가포르항"
-  },
   "244660815": {
    "mmsi": "244660815",
    "events": [
@@ -12924,15 +11741,22 @@
      "to": "항해 중",
      "to_code": 0,
      "port": "로테르담항"
+    },
+    {
+     "time_utc": "2026-11-29T12:32:11+00:00",
+     "from": "항해 중",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "로테르담항"
     }
    ],
    "name": "VLISSINGEN",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.96122,
-   "lon": 4.05963,
-   "sog": 7.5,
-   "last_seen_utc": "2026-11-29T03:17:20+00:00",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.91535,
+   "lon": 4.20402,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:11+00:00",
    "port": "로테르담항",
    "ship_type": 90,
    "destination": "AMALIAHAVEN"
@@ -13059,20 +11883,6 @@
    "ship_type": 82,
    "destination": "ROTTERDAM",
    "imo": 9191175
-  },
-  "218030600": {
-   "mmsi": "218030600",
-   "events": [],
-   "name": "ESCO",
-   "ship_type": 80,
-   "destination": "ROTTERDAM BOTLEK  TO",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.88794,
-   "lon": 4.31772,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:11+00:00",
-   "port": "로테르담항"
   },
   "244076746": {
    "mmsi": "244076746",
@@ -13206,21 +12016,6 @@
    "destination": "NL MAASSLUIS",
    "imo": 9705706
   },
-  "244758000": {
-   "mmsi": "244758000",
-   "events": [],
-   "name": "STENA HOLLANDICA",
-   "ship_type": 61,
-   "destination": "NL HVH / GB HRW V.V.",
-   "imo": 9419163,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.9721,
-   "lon": 4.13371,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:54:42+00:00",
-   "port": "로테르담항"
-  },
   "403515001": {
    "mmsi": "403515001",
    "events": [],
@@ -13322,32 +12117,6 @@
    "destination": "SIN_PEBGB",
    "imo": 9433547
   },
-  "211475980": {
-   "mmsi": "211475980",
-   "events": [],
-   "name": "HERKULES II",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.95901,
-   "lon": 4.10847,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:55:47+00:00",
-   "port": "로테르담항"
-  },
-  "211132800": {
-   "mmsi": "211132800",
-   "events": [],
-   "name": "SHAKIRA",
-   "ship_type": 80,
-   "destination": "ROTTERDAM",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.87341,
-   "lon": 4.27245,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:05+00:00",
-   "port": "로테르담항"
-  },
   "563265200": {
    "mmsi": "563265200",
    "events": [],
@@ -13372,10 +12141,10 @@
    "imo": 9213935,
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.27715,
-   "lon": 103.87988,
+   "lat": 1.27688,
+   "lon": 103.87978,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:34+00:00",
+   "last_seen_utc": "2026-11-29T12:32:36+00:00",
    "port": "싱가포르항"
   },
   "244630115": {
@@ -13450,21 +12219,6 @@
    "name": "BLUE NATHALIE",
    "ship_type": 80,
    "destination": "ROTTERDAM BOTLEK  BO"
-  },
-  "277548000": {
-   "mmsi": "277548000",
-   "events": [],
-   "name": "TULIPA SEAWAYS",
-   "ship_type": 71,
-   "destination": "NLVLA-GBFXT-NLVLA",
-   "imo": 9809100,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.9001,
-   "lon": 4.2812,
-   "sog": 14.2,
-   "last_seen_utc": "2026-11-24T06:56:57+00:00",
-   "port": "로테르담항"
   },
   "244717904": {
    "mmsi": "244717904",
@@ -13694,7 +12448,14 @@
    "name": "PROSEIDON",
    "ship_type": 99,
    "destination": "ROTTERDAM",
-   "imo": 9914278
+   "imo": 9914278,
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.88149,
+   "lon": 4.30854,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:30:41+00:00",
+   "port": "로테르담항"
   },
   "205252390": {
    "mmsi": "205252390",
@@ -13957,15 +12718,22 @@
      "to": "묘박(정박지 대기)",
      "to_code": 1,
      "port": "싱가포르항"
+    },
+    {
+     "time_utc": "2026-11-29T12:30:46+00:00",
+     "from": "묘박(정박지 대기)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "싱가포르항"
     }
    ],
    "name": "CSM TAURUS",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.27643,
-   "lon": 104.00992,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-25T12:40:21+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.27097,
+   "lon": 103.89036,
+   "sog": 2.1,
+   "last_seen_utc": "2026-11-29T12:30:59+00:00",
    "port": "싱가포르항"
   },
   "244850211": {
@@ -13989,7 +12757,14 @@
    "name": "CORAL",
    "ship_type": 52,
    "destination": "BATAM",
-   "imo": 9427689
+   "imo": 9427689,
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.15874,
+   "lon": 103.97072,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:54+00:00",
+   "port": "싱가포르항"
   },
   "563150800": {
    "mmsi": "563150800",
@@ -14116,35 +12891,6 @@
    "port": "로테르담항",
    "ship_type": 99
   },
-  "244690001": {
-   "mmsi": "244690001",
-   "events": [],
-   "name": "WATERBOOT 5",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.96174,
-   "lon": 4.13927,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:22+00:00",
-   "port": "로테르담항",
-   "ship_type": 99,
-   "destination": "SEAVESSEL ONLY"
-  },
-  "636024513": {
-   "mmsi": "636024513",
-   "events": [],
-   "name": "MSC VIOLA",
-   "ship_type": 71,
-   "destination": "NLRTM",
-   "imo": 9947172,
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.94791,
-   "lon": 4.05131,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:39+00:00",
-   "port": "로테르담항"
-  },
   "357715000": {
    "mmsi": "357715000",
    "events": [],
@@ -14175,10 +12921,10 @@
    "destination": "ROTTERDAM",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.88893,
-   "lon": 4.313,
+   "lat": 51.88891,
+   "lon": 4.31303,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:18:42+00:00",
+   "last_seen_utc": "2026-11-29T12:32:07+00:00",
    "port": "로테르담항"
   },
   "269057360": {
@@ -14233,10 +12979,10 @@
    "name": "RUBICON NN22",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.26192,
-   "lon": 103.84552,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-27T05:21:10+00:00",
+   "lat": 1.27975,
+   "lon": 103.74526,
+   "sog": 4.4,
+   "last_seen_utc": "2026-11-29T12:31:59+00:00",
    "port": "싱가포르항"
   },
   "230925000": {
@@ -14324,21 +13070,6 @@
    "last_seen_utc": "2026-11-27T05:20:46+00:00",
    "port": "로테르담항"
   },
-  "210968000": {
-   "mmsi": "210968000",
-   "events": [],
-   "name": "TONGA PROSPERITY",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.31697,
-   "lon": 104.07401,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:56:48+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "SINGAPORE",
-   "imo": 9503237
-  },
   "246536000": {
    "mmsi": "246536000",
    "events": [
@@ -14361,24 +13092,19 @@
    "ship_type": 55,
    "destination": "TOP SECRET@@@@@@@@"
   },
-  "565733000": {
-   "mmsi": "565733000",
-   "events": [],
-   "name": "KANTEK 2",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.29337,
-   "lon": 103.96828,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-24T06:55:35+00:00",
-   "port": "싱가포르항"
-  },
   "244660862": {
    "mmsi": "244660862",
    "events": [],
    "name": "VORSTENBOSCH",
    "ship_type": 80,
-   "destination": "ANTWERPEN MARSHALLDO"
+   "destination": "ANTWERPEN MARSHALLDO",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.96737,
+   "lon": 4.04118,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:36+00:00",
+   "port": "로테르담항"
   },
   "311001648": {
    "mmsi": "311001648",
@@ -14419,10 +13145,10 @@
    "imo": 9376701,
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.89717,
-   "lon": 4.23369,
+   "lat": 51.89796,
+   "lon": 4.23165,
    "sog": 0,
-   "last_seen_utc": "2026-11-24T06:54:54+00:00",
+   "last_seen_utc": "2026-11-29T12:30:16+00:00",
    "port": "로테르담항"
   },
   "244690168": {
@@ -14626,28 +13352,14 @@
    "name": "FAIRPLAY III",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.96394,
-   "lon": 4.09535,
+   "lat": 51.96407,
+   "lon": 4.09487,
    "sog": 0,
-   "last_seen_utc": "2026-11-26T04:22:37+00:00",
+   "last_seen_utc": "2026-11-29T12:31:56+00:00",
    "port": "로테르담항",
    "ship_type": 52,
    "destination": "NLRTM",
    "imo": 9365116
-  },
-  "205522890": {
-   "mmsi": "205522890",
-   "events": [],
-   "name": "PUCCINI",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.87605,
-   "lon": 4.29269,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:05+00:00",
-   "port": "로테르담항",
-   "ship_type": 80,
-   "destination": "ROTTERDAM BOTLEK  BO"
   },
   "636026197": {
    "mmsi": "636026197",
@@ -14735,28 +13447,21 @@
    "name": "BLUE STALLION",
    "ship_type": 80,
    "destination": "PEBGC SGP",
-   "imo": 9367499
-  },
-  "244002868": {
-   "mmsi": "244002868",
-   "events": [],
-   "name": "KEIZERSTAD",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.88792,
-   "lon": 4.31789,
+   "imo": 9367499,
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.29617,
+   "lon": 103.99727,
    "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:28+00:00",
-   "port": "로테르담항",
-   "ship_type": 80,
-   "destination": "ROTTERDAM"
+   "last_seen_utc": "2026-11-29T12:30:56+00:00",
+   "port": "싱가포르항"
   },
   "563226900": {
    "mmsi": "563226900",
    "events": [],
    "name": "AMALTHEA",
    "ship_type": 89,
-   "destination": "AEPC",
+   "destination": "AEPB",
    "imo": 9987457
   },
   "565288000": {
@@ -14892,10 +13597,10 @@
    "name": "CHARLOCK",
    "status": 3,
    "status_text": "조종 제한",
-   "lat": 51.96005,
-   "lon": 3.95622,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-29T03:16:57+00:00",
+   "lat": 51.95217,
+   "lon": 3.95761,
+   "sog": 0.4,
+   "last_seen_utc": "2026-11-29T12:31:46+00:00",
    "port": "로테르담항"
   },
   "305372000": {
@@ -14934,29 +13639,6 @@
    "port": "로테르담항",
    "ship_type": 80,
    "destination": "ROTTERDAM HARTELKANA"
-  },
-  "257530000": {
-   "mmsi": "257530000",
-   "events": [
-    {
-     "time_utc": "2026-11-22T21:43:24+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "OSHIMANA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.9619,
-   "lon": 4.05164,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:05+00:00",
-   "port": "로테르담항",
-   "ship_type": 70,
-   "destination": "ROTTERDAM NLRTM",
-   "imo": 9249295
   },
   "563012600": {
    "mmsi": "563012600",
@@ -15042,10 +13724,10 @@
    "name": "MERLION 20",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.30036,
-   "lon": 103.96511,
+   "lat": 1.30052,
+   "lon": 103.965,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:35:52+00:00",
+   "last_seen_utc": "2026-11-29T12:30:28+00:00",
    "port": "싱가포르항"
   },
   "352001852": {
@@ -15181,28 +13863,6 @@
    "name": "ST MAARTEN",
    "ship_type": 80,
    "destination": "ROTTERDAM BOTLEK  BO"
-  },
-  "269057211": {
-   "mmsi": "269057211",
-   "events": [
-    {
-     "time_utc": "2026-11-24T06:56:08+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "AMULET",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.95704,
-   "lon": 4.1479,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:08+00:00",
-   "port": "로테르담항",
-   "ship_type": 0,
-   "destination": "ROTTERDAM 7E PETROHA"
   },
   "244032276": {
    "mmsi": "244032276",
@@ -15346,15 +14006,22 @@
      "to": "항해 중",
      "to_code": 0,
      "port": "싱가포르항"
+    },
+    {
+     "time_utc": "2026-11-29T12:32:13+00:00",
+     "from": "항해 중",
+     "to": "묘박(정박지 대기)",
+     "to_code": 1,
+     "port": "싱가포르항"
     }
    ],
    "name": "IGAN",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.19733,
-   "lon": 103.74688,
-   "sog": 3.3,
-   "last_seen_utc": "2026-11-25T12:41:08+00:00",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.3021,
+   "lon": 103.98804,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:13+00:00",
    "port": "싱가포르항"
   },
   "563097000": {
@@ -15434,18 +14101,6 @@
    "ship_type": 84,
    "destination": "NLRTM",
    "imo": 9511442
-  },
-  "244710225": {
-   "mmsi": "244710225",
-   "events": [],
-   "name": "CTT HENGELO",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.9687,
-   "lon": 4.13324,
-   "sog": 7.2,
-   "last_seen_utc": "2026-11-24T06:54:50+00:00",
-   "port": "로테르담항"
   },
   "352006077": {
    "mmsi": "352006077",
@@ -15739,17 +14394,25 @@
   },
   "246572000": {
    "mmsi": "246572000",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:30:58+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
+    }
+   ],
    "name": "AMAZONEBORG",
    "ship_type": 70,
    "destination": "NLSLU",
    "imo": 9333541,
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.896,
-   "lon": 4.28855,
-   "sog": 0,
-   "last_seen_utc": "2026-11-28T07:36:21+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 52.01917,
+   "lon": 3.95211,
+   "sog": 12.4,
+   "last_seen_utc": "2026-11-29T12:30:58+00:00",
    "port": "로테르담항"
   },
   "255805893": {
@@ -15892,31 +14555,6 @@
    "destination": "GBLGP",
    "imo": 1016666
   },
-  "244131479": {
-   "mmsi": "244131479",
-   "events": [],
-   "name": "ARINA HENDRIKA",
-   "status": 15,
-   "status_text": "코드 15",
-   "lat": 51.95227,
-   "lon": 4.11968,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:36+00:00",
-   "port": "로테르담항",
-   "ship_type": 79
-  },
-  "563098800": {
-   "mmsi": "563098800",
-   "events": [],
-   "name": "MARINE VICKY",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.26949,
-   "lon": 103.94999,
-   "sog": 4.3,
-   "last_seen_utc": "2026-11-24T06:55:23+00:00",
-   "port": "싱가포르항"
-  },
   "255802490": {
    "mmsi": "255802490",
    "events": [],
@@ -16005,21 +14643,6 @@
    "last_seen_utc": "2026-11-25T22:28:15+00:00",
    "port": "로테르담항"
   },
-  "636017036": {
-   "mmsi": "636017036",
-   "events": [],
-   "name": "LAOURA",
-   "ship_type": 70,
-   "destination": "SGSIN",
-   "imo": 9762912,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.24565,
-   "lon": 104.0789,
-   "sog": 14.2,
-   "last_seen_utc": "2026-11-24T06:57:30+00:00",
-   "port": "싱가포르항"
-  },
   "352004817": {
    "mmsi": "352004817",
    "events": [],
@@ -16034,20 +14657,6 @@
    "sog": 0,
    "last_seen_utc": "2026-11-25T22:28:29+00:00",
    "port": "로테르담항"
-  },
-  "244740409": {
-   "mmsi": "244740409",
-   "events": [],
-   "name": "EUCHARISTEO",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.94792,
-   "lon": 4.17398,
-   "sog": 4.8,
-   "last_seen_utc": "2026-11-24T06:55:05+00:00",
-   "port": "로테르담항",
-   "ship_type": 79,
-   "destination": "HENGELO"
   },
   "244690864": {
    "mmsi": "244690864",
@@ -16082,18 +14691,6 @@
    "sog": 0.1,
    "last_seen_utc": "2026-11-27T05:21:26+00:00",
    "port": "싱가포르항"
-  },
-  "636016128": {
-   "mmsi": "636016128",
-   "events": [],
-   "name": "WHITE MOON",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.92733,
-   "lon": 4.2067,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:12+00:00",
-   "port": "로테르담항"
   },
   "563656000": {
    "mmsi": "563656000",
@@ -16130,19 +14727,6 @@
    "last_seen_utc": "2026-11-27T05:21:40+00:00",
    "port": "로테르담항"
   },
-  "244750353": {
-   "mmsi": "244750353",
-   "events": [],
-   "name": "IMATRA",
-   "ship_type": 79,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.86728,
-   "lon": 4.31866,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:22+00:00",
-   "port": "로테르담항"
-  },
   "636024582": {
    "mmsi": "636024582",
    "events": [],
@@ -16150,20 +14734,6 @@
    "ship_type": 70,
    "destination": "MYPKG",
    "imo": 9433066
-  },
-  "244650874": {
-   "mmsi": "244650874",
-   "events": [],
-   "name": "MAREA",
-   "ship_type": 79,
-   "destination": "ANTWERPEN NEUSS",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.86871,
-   "lon": 4.2538,
-   "sog": 7.2,
-   "last_seen_utc": "2026-11-24T06:54:55+00:00",
-   "port": "로테르담항"
   },
   "352006640": {
    "mmsi": "352006640",
@@ -16200,29 +14770,6 @@
    "last_seen_utc": "2026-11-26T04:22:04+00:00",
    "port": "싱가포르항"
   },
-  "351915000": {
-   "mmsi": "351915000",
-   "events": [
-    {
-     "time_utc": "2026-11-24T06:55:51+00:00",
-     "from": "묘박(정박지 대기)",
-     "to": "항해 중",
-     "to_code": 0,
-     "port": "싱가포르항"
-    }
-   ],
-   "name": "TEDORIGAWA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.23553,
-   "lon": 103.94228,
-   "sog": 10.5,
-   "last_seen_utc": "2026-11-24T06:55:51+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "PJSB",
-   "imo": 9805099
-  },
   "563030060": {
    "mmsi": "563030060",
    "events": [],
@@ -16240,7 +14787,14 @@
    "events": [],
    "name": "SARDONYX",
    "ship_type": 89,
-   "destination": "BOTLEK"
+   "destination": "BOTLEK",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.88321,
+   "lon": 4.28374,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:35+00:00",
+   "port": "로테르담항"
   },
   "312000139": {
    "mmsi": "312000139",
@@ -16256,20 +14810,6 @@
    "ship_type": 81,
    "destination": "BATAM",
    "imo": 9240902
-  },
-  "244125253": {
-   "mmsi": "244125253",
-   "events": [],
-   "name": "CAMARO XV",
-   "ship_type": 79,
-   "destination": "APM TERMINALS MAASVL",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.95021,
-   "lon": 4.0682,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:58+00:00",
-   "port": "로테르담항"
   },
   "636093154": {
    "mmsi": "636093154",
@@ -16303,30 +14843,23 @@
   },
   "244000575": {
    "mmsi": "244000575",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:32:50+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
+    }
+   ],
    "name": "PENNSYLVANIA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.96816,
-   "lon": 4.03916,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:18+00:00",
-   "port": "로테르담항"
-  },
-  "431220000": {
-   "mmsi": "431220000",
-   "events": [],
-   "name": "ASTRAL ACE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.2229,
-   "lon": 103.92712,
-   "sog": 14.3,
-   "last_seen_utc": "2026-11-24T06:56:09+00:00",
-   "port": "싱가포르항",
-   "ship_type": 70,
-   "destination": "THLCH",
-   "imo": 9182368
+   "lat": 51.9491,
+   "lon": 4.0798,
+   "sog": 8.6,
+   "last_seen_utc": "2026-11-29T12:32:50+00:00",
+   "port": "로테르담항"
   },
   "431773000": {
    "mmsi": "431773000",
@@ -16349,21 +14882,6 @@
    "name": "REALENGRACHT",
    "ship_type": 0,
    "destination": "."
-  },
-  "538010227": {
-   "mmsi": "538010227",
-   "events": [],
-   "name": "MADELYN GRACE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.25985,
-   "lon": 103.90225,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:19+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "SINGAPORE",
-   "imo": 9710488
   },
   "255917268": {
    "mmsi": "255917268",
@@ -16392,21 +14910,6 @@
    "last_seen_utc": "2026-11-25T03:02:10+00:00",
    "port": "로테르담항"
   },
-  "229561000": {
-   "mmsi": "229561000",
-   "events": [],
-   "name": "IMERA",
-   "ship_type": 89,
-   "destination": "NL RTM",
-   "imo": 9458066,
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.87438,
-   "lon": 4.31235,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:08+00:00",
-   "port": "로테르담항"
-  },
   "636018821": {
    "mmsi": "636018821",
    "events": [],
@@ -16421,10 +14924,10 @@
    "name": "UNI SUPPLY 1",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.29502,
-   "lon": 103.93739,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-29T03:15:41+00:00",
+   "lat": 1.29529,
+   "lon": 103.93867,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:04+00:00",
    "port": "싱가포르항",
    "ship_type": 80,
    "destination": "AEPB",
@@ -16474,42 +14977,6 @@
    "ship_type": 80,
    "destination": "ROTTERDAM 2E PETROHA"
   },
-  "413858000": {
-   "mmsi": "413858000",
-   "events": [],
-   "name": "REN MA ZUO",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.2546,
-   "lon": 103.90789,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:54:39+00:00",
-   "port": "싱가포르항"
-  },
-  "564957000": {
-   "mmsi": "564957000",
-   "events": [],
-   "name": "PM REGALIA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.20622,
-   "lon": 103.88675,
-   "sog": 13.4,
-   "last_seen_utc": "2026-11-24T06:57:12+00:00",
-   "port": "싱가포르항"
-  },
-  "255806148": {
-   "mmsi": "255806148",
-   "events": [],
-   "name": "MARIELYST",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.93125,
-   "lon": 3.74784,
-   "sog": 0.4,
-   "last_seen_utc": "2026-11-24T06:54:41+00:00",
-   "port": "로테르담항"
-  },
   "244660395": {
    "mmsi": "244660395",
    "events": [],
@@ -16536,18 +15003,6 @@
    "ship_type": 80,
    "destination": "SAMBU",
    "imo": 8538364
-  },
-  "370394000": {
-   "mmsi": "370394000",
-   "events": [],
-   "name": "LIMCO LOGGER",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.24916,
-   "lon": 103.8763,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-24T06:54:43+00:00",
-   "port": "싱가포르항"
   },
   "244002799": {
    "mmsi": "244002799",
@@ -16577,38 +15032,6 @@
    "last_seen_utc": "2026-11-25T03:02:10+00:00",
    "port": "로테르담항"
   },
-  "211501340": {
-   "mmsi": "211501340",
-   "events": [
-    {
-     "time_utc": "2026-11-24T06:55:59+00:00",
-     "from": "항해 중",
-     "to": "계류(접안)",
-     "to_code": 5,
-     "port": "로테르담항"
-    }
-   ],
-   "name": "EXCELSIOR",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.95923,
-   "lon": 4.05878,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-24T06:55:59+00:00",
-   "port": "로테르담항"
-  },
-  "636020873": {
-   "mmsi": "636020873",
-   "events": [],
-   "name": "BUILDER",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.22931,
-   "lon": 103.93992,
-   "sog": 7.2,
-   "last_seen_utc": "2026-11-24T06:56:54+00:00",
-   "port": "싱가포르항"
-  },
   "563346800": {
    "mmsi": "563346800",
    "events": [],
@@ -16617,18 +15040,6 @@
    "destination": "PEBGB",
    "imo": 1071367
   },
-  "477233200": {
-   "mmsi": "477233200",
-   "events": [],
-   "name": "KOTA PURI",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.24577,
-   "lon": 103.8911,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:54:54+00:00",
-   "port": "싱가포르항"
-  },
   "210041000": {
    "mmsi": "210041000",
    "events": [],
@@ -16636,30 +15047,6 @@
    "ship_type": 70,
    "destination": "NLDOR",
    "imo": 9617301
-  },
-  "226003180": {
-   "mmsi": "226003180",
-   "events": [],
-   "name": "GIGI",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.96135,
-   "lon": 4.04667,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:08+00:00",
-   "port": "로테르담항"
-  },
-  "244710129": {
-   "mmsi": "244710129",
-   "events": [],
-   "name": "ANNA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.95821,
-   "lon": 4.01084,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:03+00:00",
-   "port": "로테르담항"
   },
   "236111791": {
    "mmsi": "236111791",
@@ -16684,30 +15071,6 @@
    "last_seen_utc": "2026-11-25T03:02:08+00:00",
    "port": "로테르담항"
   },
-  "269057004": {
-   "mmsi": "269057004",
-   "events": [],
-   "name": "TREASURE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.89891,
-   "lon": 4.29121,
-   "sog": 8.5,
-   "last_seen_utc": "2026-11-24T06:55:25+00:00",
-   "port": "로테르담항"
-  },
-  "244740865": {
-   "mmsi": "244740865",
-   "events": [],
-   "name": "FIDUCIA",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.94236,
-   "lon": 3.98087,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:07+00:00",
-   "port": "로테르담항"
-  },
   "232011743": {
    "mmsi": "232011743",
    "events": [],
@@ -16723,18 +15086,6 @@
    "last_seen_utc": "2026-11-25T03:00:44+00:00",
    "port": "싱가포르항"
   },
-  "563022630": {
-   "mmsi": "563022630",
-   "events": [],
-   "name": "BINA MARINE 107",
-   "status": 8,
-   "status_text": "범주 중",
-   "lat": 1.21903,
-   "lon": 103.88661,
-   "sog": 1.5,
-   "last_seen_utc": "2026-11-24T06:57:25+00:00",
-   "port": "싱가포르항"
-  },
   "244730543": {
    "mmsi": "244730543",
    "events": [],
@@ -16745,18 +15096,6 @@
    "lon": 4.20521,
    "sog": 8.5,
    "last_seen_utc": "2026-11-25T12:41:37+00:00",
-   "port": "로테르담항"
-  },
-  "244710707": {
-   "mmsi": "244710707",
-   "events": [],
-   "name": "POOLSTER",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.8804,
-   "lon": 4.30871,
-   "sog": 2.3,
-   "last_seen_utc": "2026-11-24T06:57:22+00:00",
    "port": "로테르담항"
   },
   "228467900": {
@@ -16773,30 +15112,6 @@
    "ship_type": 70,
    "destination": "NLRTM",
    "imo": 9985954
-  },
-  "211446830": {
-   "mmsi": "211446830",
-   "events": [],
-   "name": "ODEON",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.88928,
-   "lon": 4.22793,
-   "sog": 6,
-   "last_seen_utc": "2026-11-24T06:57:13+00:00",
-   "port": "로테르담항"
-  },
-  "413367780": {
-   "mmsi": "413367780",
-   "events": [],
-   "name": "NAN LIAN 006",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.19914,
-   "lon": 103.86977,
-   "sog": 12.5,
-   "last_seen_utc": "2026-11-24T06:55:24+00:00",
-   "port": "싱가포르항"
   },
   "269057052": {
    "mmsi": "269057052",
@@ -16845,18 +15160,6 @@
    "last_seen_utc": "2026-11-25T03:02:29+00:00",
    "port": "싱가포르항"
   },
-  "441614000": {
-   "mmsi": "441614000",
-   "events": [],
-   "name": "C.FREEDOM",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.26964,
-   "lon": 103.9187,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:32+00:00",
-   "port": "싱가포르항"
-  },
   "636017867": {
    "mmsi": "636017867",
    "events": [],
@@ -16867,17 +15170,25 @@
   },
   "563209600": {
    "mmsi": "563209600",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:30:14+00:00",
+     "from": "항해 중",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "로테르담항"
+    }
+   ],
    "name": "HAFNIA VALENTINO",
    "ship_type": 80,
    "destination": "ARSLO>>NLRTM",
    "imo": 9692246,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.99622,
-   "lon": 3.81679,
-   "sog": 8.1,
-   "last_seen_utc": "2026-11-24T06:57:18+00:00",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.8819,
+   "lon": 4.30886,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:14+00:00",
    "port": "로테르담항"
   },
   "352006495": {
@@ -16909,18 +15220,6 @@
    "lon": 103.98228,
    "sog": 10.2,
    "last_seen_utc": "2026-11-28T07:37:32+00:00",
-   "port": "싱가포르항"
-  },
-  "525110402": {
-   "mmsi": "525110402",
-   "events": [],
-   "name": "VOYAGE SYMPHONY",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.17675,
-   "lon": 103.953,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-24T06:55:35+00:00",
    "port": "싱가포르항"
   },
   "525110423": {
@@ -16963,18 +15262,6 @@
    "ship_type": 80,
    "destination": "ROTTERDAM GEULHAVEN"
   },
-  "244660264": {
-   "mmsi": "244660264",
-   "events": [],
-   "name": "ROZENGRACHT",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.87987,
-   "lon": 4.24688,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:55:51+00:00",
-   "port": "로테르담항"
-  },
   "563066180": {
    "mmsi": "563066180",
    "events": [],
@@ -16999,20 +15286,6 @@
    "last_seen_utc": "2026-11-26T04:21:30+00:00",
    "port": "싱가포르항"
   },
-  "244003860": {
-   "mmsi": "244003860",
-   "events": [],
-   "name": "MRD-ENFORCER",
-   "ship_type": 33,
-   "destination": "ROTTERDAM",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.92169,
-   "lon": 4.24848,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:56:52+00:00",
-   "port": "로테르담항"
-  },
   "244004681": {
    "mmsi": "244004681",
    "events": [],
@@ -17027,95 +15300,6 @@
    "last_seen_utc": "2026-11-27T05:20:57+00:00",
    "port": "로테르담항"
   },
-  "563337100": {
-   "mmsi": "563337100",
-   "events": [],
-   "status": 9,
-   "status_text": "코드 9",
-   "lat": 1.11285,
-   "lon": 103.93809,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:00+00:00",
-   "port": "싱가포르항"
-  },
-  "565873000": {
-   "mmsi": "565873000",
-   "events": [],
-   "name": "MTM SANTOS",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.2409,
-   "lon": 104.07038,
-   "sog": 4,
-   "last_seen_utc": "2026-11-24T06:56:05+00:00",
-   "port": "싱가포르항",
-   "ship_type": 80,
-   "destination": "ID BUR",
-   "imo": 9712606
-  },
-  "636026452": {
-   "mmsi": "636026452",
-   "events": [],
-   "name": "NAVIOS AURORA II",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.13799,
-   "lon": 103.73877,
-   "sog": 8.1,
-   "last_seen_utc": "2026-11-24T06:56:05+00:00",
-   "port": "싱가포르항"
-  },
-  "244700736": {
-   "mmsi": "244700736",
-   "events": [],
-   "name": "ZELDENRUST",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.87928,
-   "lon": 4.24335,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:07+00:00",
-   "port": "로테르담항"
-  },
-  "311001038": {
-   "mmsi": "311001038",
-   "events": [],
-   "name": "STAR PEACE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.29128,
-   "lon": 103.99025,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-24T06:56:14+00:00",
-   "port": "싱가포르항"
-  },
-  "357496000": {
-   "mmsi": "357496000",
-   "events": [],
-   "name": "CHINA STEEL PRESTIGE",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.27839,
-   "lon": 103.99827,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:15+00:00",
-   "port": "싱가포르항",
-   "ship_type": 70,
-   "destination": "SGSIN",
-   "imo": 9849241
-  },
-  "636018289": {
-   "mmsi": "636018289",
-   "events": [],
-   "name": "OMICRON EAGLE",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.2972,
-   "lon": 104.14288,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:21+00:00",
-   "port": "싱가포르항"
-  },
   "205413000": {
    "mmsi": "205413000",
    "events": [],
@@ -17123,18 +15307,6 @@
    "ship_type": 70,
    "destination": "PLGDY",
    "imo": 9860116
-  },
-  "525601821": {
-   "mmsi": "525601821",
-   "events": [],
-   "name": "MV PUTRI ANGGRENI 07",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.16472,
-   "lon": 103.9549,
-   "sog": 20.5,
-   "last_seen_utc": "2026-11-24T06:56:26+00:00",
-   "port": "싱가포르항"
   },
   "563033250": {
    "mmsi": "563033250",
@@ -17163,39 +15335,12 @@
    "last_seen_utc": "2026-11-28T07:37:26+00:00",
    "port": "싱가포르항"
   },
-  "219982000": {
-   "mmsi": "219982000",
-   "events": [],
-   "name": "JOHANNES MAERSK",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 51.92185,
-   "lon": 3.63006,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:29+00:00",
-   "port": "로테르담항",
-   "ship_type": 71,
-   "destination": "NLROT>BEANT",
-   "imo": 9215189
-  },
   "244630402": {
    "mmsi": "244630402",
    "events": [],
    "name": "NEW MEXICO",
    "ship_type": 99,
    "destination": "AMALIAHAVEN"
-  },
-  "636021563": {
-   "mmsi": "636021563",
-   "events": [],
-   "name": "PM HAYABUSA II",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.28283,
-   "lon": 103.99421,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:56:31+00:00",
-   "port": "싱가포르항"
   },
   "244974329": {
    "mmsi": "244974329",
@@ -17230,30 +15375,6 @@
    "last_seen_utc": "2026-11-26T04:22:10+00:00",
    "port": "싱가포르항",
    "name": "ENGAGER"
-  },
-  "636019841": {
-   "mmsi": "636019841",
-   "events": [],
-   "name": "MSC NILA II",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.21875,
-   "lon": 103.87197,
-   "sog": 0.8,
-   "last_seen_utc": "2026-11-24T06:56:41+00:00",
-   "port": "싱가포르항"
-  },
-  "525901751": {
-   "mmsi": "525901751",
-   "events": [],
-   "name": "OCEANNA23",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.12141,
-   "lon": 103.92625,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-24T06:56:54+00:00",
-   "port": "싱가포르항"
   },
   "244780459": {
    "mmsi": "244780459",
@@ -17309,18 +15430,6 @@
    "last_seen_utc": "2026-11-25T22:29:00+00:00",
    "port": "로테르담항"
   },
-  "525500952": {
-   "mmsi": "525500952",
-   "events": [],
-   "name": "SINAR SRIKANDI",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.17521,
-   "lon": 103.94571,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:10+00:00",
-   "port": "싱가포르항"
-  },
   "211747180": {
    "mmsi": "211747180",
    "events": [],
@@ -17335,76 +15444,12 @@
    "ship_type": 80,
    "destination": "NLRTM0115BDOCKX0000"
   },
-  "244740201": {
-   "mmsi": "244740201",
-   "events": [],
-   "name": "STRANGER",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.92346,
-   "lon": 4.25007,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:11+00:00",
-   "port": "로테르담항",
-   "ship_type": 79,
-   "destination": "MOERDIJK"
-  },
-  "244083475": {
-   "mmsi": "244083475",
-   "events": [],
-   "name": "VIGILANT",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.86567,
-   "lon": 4.26955,
-   "sog": 7.5,
-   "last_seen_utc": "2026-11-24T06:57:19+00:00",
-   "port": "로테르담항"
-  },
-  "244140389": {
-   "mmsi": "244140389",
-   "events": [],
-   "name": "GOUWENAAR 2",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.93792,
-   "lon": 4.06521,
-   "sog": 8.7,
-   "last_seen_utc": "2026-11-24T06:57:23+00:00",
-   "port": "로테르담항"
-  },
   "244721416": {
    "mmsi": "244721416",
    "events": [],
    "name": "BLAAK",
    "ship_type": 89,
    "destination": "DUISBURG  TCS DUIBUR"
-  },
-  "525000000": {
-   "mmsi": "525000000",
-   "events": [],
-   "status": 4,
-   "status_text": "흘수 제약",
-   "lat": 1.16044,
-   "lon": 103.99551,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:25+00:00",
-   "port": "싱가포르항"
-  },
-  "255915945": {
-   "mmsi": "255915945",
-   "events": [],
-   "name": "STAR CAPOEIRA",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.28943,
-   "lon": 104.01478,
-   "sog": 0.3,
-   "last_seen_utc": "2026-11-24T06:57:26+00:00",
-   "port": "싱가포르항",
-   "ship_type": 70,
-   "destination": "SG SIN",
-   "imo": 9719537
   },
   "525108039": {
    "mmsi": "525108039",
@@ -17417,42 +15462,6 @@
    "sog": 0.1,
    "last_seen_utc": "2026-11-25T22:27:31+00:00",
    "port": "싱가포르항"
-  },
-  "244004774": {
-   "mmsi": "244004774",
-   "events": [],
-   "name": "SALIX",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.89224,
-   "lon": 4.27105,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:31+00:00",
-   "port": "로테르담항"
-  },
-  "244670780": {
-   "mmsi": "244670780",
-   "events": [],
-   "name": "VEERHAVEN IV",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.95814,
-   "lon": 4.11114,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-24T06:57:34+00:00",
-   "port": "로테르담항"
-  },
-  "228369800": {
-   "mmsi": "228369800",
-   "events": [],
-   "name": "CMA CGM ST. LAURENT",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.94794,
-   "lon": 3.98753,
-   "sog": 0,
-   "last_seen_utc": "2026-11-24T06:57:35+00:00",
-   "port": "로테르담항"
   },
   "211136490": {
    "mmsi": "211136490",
@@ -18415,14 +16424,22 @@
   },
   "255804460": {
    "mmsi": "255804460",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:32:17+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
+    }
+   ],
    "name": "JOHANN ESSBERGER",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.87747,
-   "lon": 4.29264,
-   "sog": 0,
-   "last_seen_utc": "2026-11-25T03:01:44+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 52.01331,
+   "lon": 3.89923,
+   "sog": 13.5,
+   "last_seen_utc": "2026-11-29T12:32:17+00:00",
    "port": "로테르담항"
   },
   "218054530": {
@@ -19526,17 +17543,25 @@
   },
   "563078430": {
    "mmsi": "563078430",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:31:19+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "싱가포르항"
+    }
+   ],
    "name": "BOONTEK",
    "ship_type": 80,
    "destination": "AEPB",
    "imo": 9948889,
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 1.23974,
-   "lon": 103.74957,
-   "sog": 0,
-   "last_seen_utc": "2026-11-26T04:20:04+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.29138,
+   "lon": 103.99025,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:19+00:00",
    "port": "싱가포르항"
   },
   "564346000": {
@@ -19545,10 +17570,10 @@
    "name": "HORIZON 6",
    "status": 8,
    "status_text": "범주 중",
-   "lat": 1.25996,
-   "lon": 103.80402,
-   "sog": 11.4,
-   "last_seen_utc": "2026-11-27T05:20:54+00:00",
+   "lat": 1.20125,
+   "lon": 103.88441,
+   "sog": 21.2,
+   "last_seen_utc": "2026-11-29T12:29:59+00:00",
    "port": "싱가포르항"
   },
   "244150949": {
@@ -19587,10 +17612,10 @@
    "name": "NOBLE ORION TG46",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.26331,
-   "lon": 103.83722,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-29T03:15:24+00:00",
+   "lat": 1.26079,
+   "lon": 103.82538,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:24+00:00",
    "port": "싱가포르항"
   },
   "311001541": {
@@ -19770,10 +17795,10 @@
    "name": "LEONORE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.94007,
-   "lon": 4.17122,
-   "sog": 0.9,
-   "last_seen_utc": "2026-11-29T03:17:13+00:00",
+   "lat": 51.95707,
+   "lon": 4.14506,
+   "sog": 7.2,
+   "last_seen_utc": "2026-11-29T12:31:25+00:00",
    "port": "로테르담항"
   },
   "533133238": {
@@ -19834,10 +17859,10 @@
    "name": "MINERVA SYMPHONY",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.26112,
-   "lon": 103.91167,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-27T05:20:19+00:00",
+   "lat": 1.26114,
+   "lon": 103.91068,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:32:28+00:00",
    "port": "싱가포르항",
    "ship_type": 89,
    "destination": "SG PEBGC",
@@ -19933,10 +17958,10 @@
    "name": "H7 SFC2",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.27792,
-   "lon": 103.90073,
+   "lat": 1.27906,
+   "lon": 103.9011,
    "sog": 0.1,
-   "last_seen_utc": "2026-11-25T12:41:27+00:00",
+   "last_seen_utc": "2026-11-29T12:30:51+00:00",
    "port": "싱가포르항"
   },
   "525121026": {
@@ -19995,14 +18020,22 @@
   },
   "253000115": {
    "mmsi": "253000115",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:30:21+00:00",
+     "from": "항해 중",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "로테르담항"
+    }
+   ],
    "name": "CARPE OMNIA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.93007,
-   "lon": 4.19721,
-   "sog": 12,
-   "last_seen_utc": "2026-11-25T12:41:30+00:00",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.88017,
+   "lon": 4.26946,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:21+00:00",
    "port": "로테르담항"
   },
   "241334000": {
@@ -20042,14 +18075,22 @@
   },
   "566210000": {
    "mmsi": "566210000",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:31:48+00:00",
+     "from": "묘박(정박지 대기)",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "싱가포르항"
+    }
+   ],
    "name": "EMISSARY",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.2921,
-   "lon": 103.93989,
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 1.29263,
+   "lon": 103.96445,
    "sog": 0,
-   "last_seen_utc": "2026-11-25T12:41:34+00:00",
+   "last_seen_utc": "2026-11-29T12:31:48+00:00",
    "port": "싱가포르항",
    "ship_type": 0,
    "destination": "AEPB/C",
@@ -20460,10 +18501,12 @@
    "status": 0,
    "status_text": "항해 중",
    "lat": 51.89964,
-   "lon": 4.32293,
+   "lon": 4.32286,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:58+00:00",
-   "port": "로테르담항"
+   "last_seen_utc": "2026-11-29T12:31:58+00:00",
+   "port": "로테르담항",
+   "ship_type": 99,
+   "destination": "ROTTERDAM"
   },
   "564892000": {
    "mmsi": "564892000",
@@ -20727,10 +18770,10 @@
    "name": "POSEIDON",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.92266,
-   "lon": 4.24981,
+   "lat": 51.92268,
+   "lon": 4.24977,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:38+00:00",
+   "last_seen_utc": "2026-11-29T12:31:08+00:00",
    "port": "로테르담항",
    "ship_type": 60,
    "destination": "UTRECHT"
@@ -20913,10 +18956,10 @@
    "name": "ORACLE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.94593,
-   "lon": 4.09011,
-   "sog": 2.5,
-   "last_seen_utc": "2026-11-25T22:26:45+00:00",
+   "lat": 51.94729,
+   "lon": 4.08725,
+   "sog": 4.2,
+   "last_seen_utc": "2026-11-29T12:29:56+00:00",
    "port": "로테르담항"
   },
   "563238400": {
@@ -21278,10 +19321,10 @@
    "name": "TIAN DU FENG",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.28864,
-   "lon": 103.97571,
+   "lat": 1.28946,
+   "lon": 103.9785,
    "sog": 0,
-   "last_seen_utc": "2026-11-25T22:27:07+00:00",
+   "last_seen_utc": "2026-11-29T12:30:30+00:00",
    "port": "싱가포르항"
   },
   "563088340": {
@@ -21625,10 +19668,10 @@
    "name": "EMINENCE",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.27963,
-   "lon": 103.92459,
-   "sog": 7,
-   "last_seen_utc": "2026-11-28T07:37:26+00:00",
+   "lat": 1.25818,
+   "lon": 103.93033,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:01+00:00",
    "port": "싱가포르항"
   },
   "677037300": {
@@ -22606,14 +20649,22 @@
   },
   "352001013": {
    "mmsi": "352001013",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:31:30+00:00",
+     "from": "계류(접안)",
+     "to": "묘박(정박지 대기)",
+     "to_code": 1,
+     "port": "싱가포르항"
+    }
+   ],
    "name": "ORIENTAL MASTER",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 1.3017,
-   "lon": 103.72058,
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.25364,
+   "lon": 103.8729,
    "sog": 0,
-   "last_seen_utc": "2026-11-26T04:20:06+00:00",
+   "last_seen_utc": "2026-11-29T12:31:30+00:00",
    "port": "싱가포르항",
    "ship_type": 70,
    "destination": "SG SIN AWE ANCHORAGE",
@@ -22825,7 +20876,14 @@
    "events": [],
    "name": "VIERWALDSTAETTERSEE",
    "ship_type": 80,
-   "destination": "ROTTERDAM DONAUHAVE"
+   "destination": "ROTTERDAM DONAUHAVE",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.89876,
+   "lon": 4.22379,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:33+00:00",
+   "port": "로테르담항"
   },
   "305370000": {
    "mmsi": "305370000",
@@ -22892,16 +20950,24 @@
   },
   "244660423": {
    "mmsi": "244660423",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:30:57+00:00",
+     "from": "항해 중",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "로테르담항"
+    }
+   ],
    "name": "EMBATA",
    "ship_type": 80,
-   "destination": "ANTWERPEN INDUSTRIED",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.8802,
-   "lon": 4.30545,
-   "sog": 5.5,
-   "last_seen_utc": "2026-11-27T05:21:30+00:00",
+   "destination": "ROTTERDAM BOTLEK  BO",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.87821,
+   "lon": 4.30137,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:57+00:00",
    "port": "로테르담항"
   },
   "441190000": {
@@ -23319,14 +21385,22 @@
   },
   "255900000": {
    "mmsi": "255900000",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:31:50+00:00",
+     "from": "항해 중",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "로테르담항"
+    }
+   ],
    "name": "CHEM SAIPH",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 51.99148,
-   "lon": 3.79643,
-   "sog": 10,
-   "last_seen_utc": "2026-11-26T04:21:23+00:00",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.93436,
+   "lon": 4.19287,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:31:50+00:00",
    "port": "로테르담항"
   },
   "244730281": {
@@ -23390,10 +21464,10 @@
    "name": "ZOEY",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.25973,
-   "lon": 103.85235,
-   "sog": 6.6,
-   "last_seen_utc": "2026-11-27T05:19:48+00:00",
+   "lat": 1.29462,
+   "lon": 103.93444,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:15+00:00",
    "port": "싱가포르항"
   },
   "538006030": {
@@ -23986,10 +22060,10 @@
    "name": "MEJORA",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.92819,
-   "lon": 4.16926,
-   "sog": 0,
-   "last_seen_utc": "2026-11-27T05:19:42+00:00",
+   "lat": 51.86547,
+   "lon": 4.31898,
+   "sog": 8.5,
+   "last_seen_utc": "2026-11-29T12:32:01+00:00",
    "port": "로테르담항",
    "ship_type": 80,
    "destination": "GENT MOERVAART  EVOS"
@@ -24058,7 +22132,14 @@
    "name": "SLOMAN THETIS",
    "ship_type": 80,
    "destination": "CN JIA > SG SIN",
-   "imo": 9306653
+   "imo": 9306653,
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.22279,
+   "lon": 103.81131,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:23+00:00",
+   "port": "싱가포르항"
   },
   "249107000": {
    "mmsi": "249107000",
@@ -24155,7 +22236,10 @@
    "lon": 103.95537,
    "sog": 0,
    "last_seen_utc": "2026-11-27T05:19:10+00:00",
-   "port": "싱가포르항"
+   "port": "싱가포르항",
+   "ship_type": 80,
+   "destination": "AEPB",
+   "imo": 9825049
   },
   "244002225": {
    "mmsi": "244002225",
@@ -24163,10 +22247,10 @@
    "name": "MARLIJN",
    "status": 15,
    "status_text": "코드 15",
-   "lat": 51.93892,
-   "lon": 4.03345,
+   "lat": 51.93891,
+   "lon": 4.03349,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:21:20+00:00",
+   "last_seen_utc": "2026-11-29T12:30:50+00:00",
    "port": "로테르담항"
   },
   "244003214": {
@@ -24261,10 +22345,10 @@
    "name": "ALEGRIA",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.26709,
-   "lon": 103.87766,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-27T05:19:24+00:00",
+   "lat": 1.26668,
+   "lon": 103.87699,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:12+00:00",
    "port": "싱가포르항"
   },
   "355399000": {
@@ -24289,7 +22373,9 @@
    "lon": 4.29099,
    "sog": 9.1,
    "last_seen_utc": "2026-11-27T05:19:27+00:00",
-   "port": "로테르담항"
+   "port": "로테르담항",
+   "ship_type": 79,
+   "destination": "EUROPOORT"
   },
   "636016346": {
    "mmsi": "636016346",
@@ -24625,15 +22711,22 @@
      "to": "조종 제한",
      "to_code": 3,
      "port": "싱가포르항"
+    },
+    {
+     "time_utc": "2026-11-29T12:32:36+00:00",
+     "from": "조종 제한",
+     "to": "묘박(정박지 대기)",
+     "to_code": 1,
+     "port": "싱가포르항"
     }
    ],
    "name": "ZENITH SPIRIT",
-   "status": 3,
-   "status_text": "조종 제한",
-   "lat": 1.27408,
-   "lon": 103.96563,
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.27449,
+   "lon": 103.9707,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:16+00:00",
+   "last_seen_utc": "2026-11-29T12:32:36+00:00",
    "port": "싱가포르항"
   },
   "244001686": {
@@ -24931,10 +23024,10 @@
    "name": "PACIFIC GRIFFON",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.26401,
-   "lon": 103.87897,
+   "lat": 1.26411,
+   "lon": 103.87872,
    "sog": 0,
-   "last_seen_utc": "2026-11-27T05:20:50+00:00",
+   "last_seen_utc": "2026-11-29T12:30:08+00:00",
    "port": "싱가포르항",
    "ship_type": 90,
    "destination": "SINGAPORE AEW",
@@ -24958,10 +23051,10 @@
    "name": "BITUMEN SHOURI",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.24217,
-   "lon": 103.7917,
-   "sog": 0,
-   "last_seen_utc": "2026-11-27T05:20:55+00:00",
+   "lat": 1.24128,
+   "lon": 103.79183,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:29:53+00:00",
    "port": "싱가포르항"
   },
   "563413000": {
@@ -25300,10 +23393,10 @@
    "name": "PERSEITY",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.28856,
-   "lon": 104.01267,
-   "sog": 3.9,
-   "last_seen_utc": "2026-11-29T03:15:21+00:00",
+   "lat": 1.23708,
+   "lon": 103.88687,
+   "sog": 5.1,
+   "last_seen_utc": "2026-11-29T12:32:49+00:00",
    "port": "싱가포르항",
    "ship_type": 80,
    "destination": "SG",
@@ -25430,10 +23523,10 @@
    "name": "SLOT AMALIENBORG",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.88463,
-   "lon": 4.29225,
+   "lat": 51.88073,
+   "lon": 4.26507,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:36:19+00:00",
+   "last_seen_utc": "2026-11-29T12:30:03+00:00",
    "port": "로테르담항",
    "ship_type": 80,
    "destination": "INDUSTRIEDOK"
@@ -25510,17 +23603,25 @@
   },
   "354721000": {
    "mmsi": "354721000",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:32:16+00:00",
+     "from": "항해 중",
+     "to": "조종 제한",
+     "to_code": 3,
+     "port": "로테르담항"
+    }
+   ],
    "name": "BALDER",
    "ship_type": 99,
    "destination": "ROTTERDAM",
    "imo": 7710226,
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 52.01022,
-   "lon": 3.70243,
-   "sog": 2.8,
-   "last_seen_utc": "2026-11-28T07:37:08+00:00",
+   "status": 3,
+   "status_text": "조종 제한",
+   "lat": 51.92634,
+   "lon": 4.20837,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:16+00:00",
    "port": "로테르담항"
   },
   "244750133": {
@@ -25648,7 +23749,14 @@
    "mmsi": "244710358",
    "events": [],
    "name": "AMENTO",
-   "ship_type": 79
+   "ship_type": 79,
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.90186,
+   "lon": 4.34821,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:49+00:00",
+   "port": "로테르담항"
   },
   "352004683": {
    "mmsi": "352004683",
@@ -25829,10 +23937,10 @@
    "name": "SWADAYA LESTARI I",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.19472,
-   "lon": 103.9916,
-   "sog": 0.1,
-   "last_seen_utc": "2026-11-28T07:36:48+00:00",
+   "lat": 1.16504,
+   "lon": 103.99811,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:59+00:00",
    "port": "싱가포르항",
    "ship_type": 70,
    "destination": "BATAM",
@@ -25863,7 +23971,14 @@
    "events": [],
    "name": "RPA 7",
    "ship_type": 55,
-   "destination": "ROTTERDAM"
+   "destination": "ROTTERDAM",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.96137,
+   "lon": 4.09021,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:10+00:00",
+   "port": "로테르담항"
   },
   "257887000": {
    "mmsi": "257887000",
@@ -25927,7 +24042,14 @@
    "name": "MAERSK GARONNE",
    "ship_type": 71,
    "destination": "NLROT",
-   "imo": 9235579
+   "imo": 9235579,
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 52.00972,
+   "lon": 3.91531,
+   "sog": 14.8,
+   "last_seen_utc": "2026-11-29T12:30:38+00:00",
+   "port": "로테르담항"
   },
   "352002132": {
    "mmsi": "352002132",
@@ -26212,10 +24334,10 @@
    "name": "MSC MIRAYA V",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.26677,
-   "lon": 103.93932,
+   "lat": 1.26855,
+   "lon": 103.94428,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:34+00:00",
+   "last_seen_utc": "2026-11-29T12:32:25+00:00",
    "port": "싱가포르항"
   },
   "205523290": {
@@ -26304,10 +24426,10 @@
    "name": "CHARISMA",
    "status": 15,
    "status_text": "코드 15",
-   "lat": 51.86712,
-   "lon": 4.31748,
+   "lat": 51.89407,
+   "lon": 4.23059,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:35+00:00",
+   "last_seen_utc": "2026-11-29T12:31:02+00:00",
    "port": "로테르담항",
    "ship_type": 80
   },
@@ -26319,10 +24441,10 @@
    "destination": "ROTTERDAM  EXXONMOBI",
    "status": 7,
    "status_text": "어로 중",
-   "lat": 51.8845,
-   "lon": 4.2904,
+   "lat": 51.87302,
+   "lon": 4.31009,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:37+00:00",
+   "last_seen_utc": "2026-11-29T12:31:26+00:00",
    "port": "로테르담항"
   },
   "412549662": {
@@ -26370,10 +24492,10 @@
    "name": "NEXOE MAERSK",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 1.18546,
-   "lon": 103.83389,
-   "sog": 9.9,
-   "last_seen_utc": "2026-11-28T07:37:37+00:00",
+   "lat": 1.14525,
+   "lon": 103.78232,
+   "sog": 14.2,
+   "last_seen_utc": "2026-11-29T12:31:32+00:00",
    "port": "싱가포르항"
   },
   "311000227": {
@@ -26473,14 +24595,22 @@
   },
   "563243900": {
    "mmsi": "563243900",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:31:43+00:00",
+     "from": "묘박(정박지 대기)",
+     "to": "계류(접안)",
+     "to_code": 5,
+     "port": "싱가포르항"
+    }
+   ],
    "name": "PEARL LILY",
-   "status": 1,
-   "status_text": "묘박(정박지 대기)",
-   "lat": 1.29884,
-   "lon": 103.97868,
-   "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:37+00:00",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 1.26659,
+   "lon": 103.88757,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:43+00:00",
    "port": "싱가포르항"
   },
   "538009781": {
@@ -26549,10 +24679,10 @@
    "name": "SARINA",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.96135,
-   "lon": 4.0464,
+   "lat": 51.95046,
+   "lon": 4.0701,
    "sog": 0,
-   "last_seen_utc": "2026-11-28T07:37:38+00:00",
+   "last_seen_utc": "2026-11-29T12:30:04+00:00",
    "port": "로테르담항"
   },
   "244750175": {
@@ -26651,9 +24781,9 @@
    "status": 5,
    "status_text": "계류(접안)",
    "lat": 51.86664,
-   "lon": 4.29382,
+   "lon": 4.29383,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:34+00:00",
+   "last_seen_utc": "2026-11-29T12:31:14+00:00",
    "port": "로테르담항",
    "ship_type": 80,
    "destination": "AMSTERDAM AMERIKAHAV"
@@ -26755,7 +24885,14 @@
    "events": [],
    "name": "NORMA",
    "ship_type": 80,
-   "destination": "ROTTERDAM 4E  PETROH"
+   "destination": "ROTTERDAM 4E  PETROH",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.93518,
+   "lon": 4.18397,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:52+00:00",
+   "port": "로테르담항"
   },
   "244820369": {
    "mmsi": "244820369",
@@ -26900,10 +25037,10 @@
    "name": "NORDIC FREEDOM",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.26844,
-   "lon": 103.922,
+   "lat": 1.27154,
+   "lon": 103.92602,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:33+00:00",
+   "last_seen_utc": "2026-11-29T12:32:32+00:00",
    "port": "싱가포르항"
   },
   "533132115": {
@@ -26979,7 +25116,10 @@
    "lon": 3.99862,
    "sog": 2.5,
    "last_seen_utc": "2026-11-28T07:38:39+00:00",
-   "port": "로테르담항"
+   "port": "로테르담항",
+   "ship_type": 71,
+   "destination": "NLRTM",
+   "imo": 9410741
   },
   "244740148": {
    "mmsi": "244740148",
@@ -27081,10 +25221,10 @@
    "name": "TANTO HORAS",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 1.16742,
-   "lon": 103.99552,
+   "lat": 1.16743,
+   "lon": 103.99553,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:52+00:00",
+   "last_seen_utc": "2026-11-29T12:30:51+00:00",
    "port": "싱가포르항"
   },
   "305488000": {
@@ -27101,14 +25241,22 @@
   },
   "566091000": {
    "mmsi": "566091000",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:32:09+00:00",
+     "from": "항해 중",
+     "to": "묘박(정박지 대기)",
+     "to_code": 1,
+     "port": "싱가포르항"
+    }
+   ],
    "name": "ZEMIRA",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.28673,
-   "lon": 103.98248,
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.29245,
+   "lon": 103.97413,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:14:30+00:00",
+   "last_seen_utc": "2026-11-29T12:32:09+00:00",
    "port": "싱가포르항"
   },
   "525005362": {
@@ -27187,7 +25335,14 @@
    "events": [],
    "name": "VEERHAVEN VI",
    "ship_type": 99,
-   "destination": "DINTELHAVEN"
+   "destination": "DINTELHAVEN",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.96074,
+   "lon": 4.10877,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:30:03+00:00",
+   "port": "로테르담항"
   },
   "352001434": {
    "mmsi": "352001434",
@@ -27203,10 +25358,10 @@
    "name": "NOVENO",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.93475,
-   "lon": 4.14839,
+   "lat": 51.93479,
+   "lon": 4.1484,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:34+00:00",
+   "last_seen_utc": "2026-11-29T12:32:33+00:00",
    "port": "로테르담항",
    "ship_type": 99,
    "destination": "OJD_C"
@@ -27216,7 +25371,14 @@
    "events": [],
    "name": "MANOUK III",
    "ship_type": 89,
-   "destination": "3E PETROLEUMHAVEN"
+   "destination": "3E PETROLEUMHAVEN",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.87803,
+   "lon": 4.29208,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:29:56+00:00",
+   "port": "로테르담항"
   },
   "565603000": {
    "mmsi": "565603000",
@@ -27275,7 +25437,14 @@
    "name": "MSC MARTA",
    "ship_type": 70,
    "destination": "NLRTM",
-   "imo": 9295385
+   "imo": 9295385,
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95938,
+   "lon": 4.06068,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:45+00:00",
+   "port": "로테르담항"
   },
   "538004443": {
    "mmsi": "538004443",
@@ -27298,10 +25467,10 @@
    "name": "STENA FORETELLER",
    "status": 4,
    "status_text": "흘수 제약",
-   "lat": 51.94496,
-   "lon": 4.12775,
+   "lat": 51.94495,
+   "lon": 4.12777,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:20+00:00",
+   "last_seen_utc": "2026-11-29T12:32:40+00:00",
    "port": "로테르담항"
   },
   "538012041": {
@@ -27348,7 +25517,14 @@
    "name": "UHL FINESSE",
    "ship_type": 70,
    "destination": "SGSIN PEBGA",
-   "imo": 9892511
+   "imo": 9892511,
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.24295,
+   "lon": 103.86232,
+   "sog": 8.6,
+   "last_seen_utc": "2026-11-29T12:32:04+00:00",
+   "port": "싱가포르항"
   },
   "311002229": {
    "mmsi": "311002229",
@@ -27541,10 +25717,10 @@
    "name": "MOONLIGHT",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.95058,
-   "lon": 3.99792,
+   "lat": 51.97228,
+   "lon": 4.04455,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:15:36+00:00",
+   "last_seen_utc": "2026-11-29T12:30:18+00:00",
    "port": "로테르담항"
   },
   "304707000": {
@@ -27618,10 +25794,10 @@
    "name": "RIMAU SUMATERA",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.15473,
-   "lon": 103.94183,
-   "sog": 0.2,
-   "last_seen_utc": "2026-11-29T03:16:55+00:00",
+   "lat": 1.15515,
+   "lon": 103.94168,
+   "sog": 0.6,
+   "last_seen_utc": "2026-11-29T12:30:56+00:00",
    "port": "싱가포르항"
   },
   "314569000": {
@@ -27658,7 +25834,14 @@
    "name": "MAERSK LAGUNA",
    "ship_type": 71,
    "destination": "GBSOU-NLROT",
-   "imo": 9526942
+   "imo": 9526942,
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95742,
+   "lon": 4.03694,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:37+00:00",
+   "port": "로테르담항"
   },
   "616094157": {
    "mmsi": "616094157",
@@ -27690,10 +25873,10 @@
    "name": "SAILING HOME",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.97732,
-   "lon": 4.02235,
+   "lat": 51.94201,
+   "lon": 4.03502,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:58+00:00",
+   "last_seen_utc": "2026-11-29T12:30:50+00:00",
    "port": "로테르담항"
   },
   "211822470": {
@@ -27765,10 +25948,10 @@
    "name": "RIVER DRONE 2",
    "status": 0,
    "status_text": "항해 중",
-   "lat": 51.95836,
+   "lat": 51.95837,
    "lon": 4.01389,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:13+00:00",
+   "last_seen_utc": "2026-11-29T12:32:22+00:00",
    "port": "로테르담항"
   },
   "525019417": {
@@ -27839,10 +26022,10 @@
    "name": "BAOSHAN REAP",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.26328,
-   "lon": 103.897,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:25+00:00",
+   "lat": 1.26548,
+   "lon": 103.89877,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:26+00:00",
    "port": "싱가포르항"
   },
   "305015500": {
@@ -27851,11 +26034,14 @@
    "name": "TAUR",
    "status": 1,
    "status_text": "묘박(정박지 대기)",
-   "lat": 1.28852,
-   "lon": 103.95632,
+   "lat": 1.28922,
+   "lon": 103.9606,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:27+00:00",
-   "port": "싱가포르항"
+   "last_seen_utc": "2026-11-29T12:31:27+00:00",
+   "port": "싱가포르항",
+   "ship_type": 80,
+   "destination": "SG SIN (PEBG-C)",
+   "imo": 9387281
   },
   "538010765": {
    "mmsi": "538010765",
@@ -27926,10 +26112,10 @@
    "name": "SOUTH DAKOTA",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.89844,
-   "lon": 4.22173,
+   "lat": 51.89845,
+   "lon": 4.22155,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:33+00:00",
+   "last_seen_utc": "2026-11-29T12:30:54+00:00",
    "port": "로테르담항"
   },
   "244700276": {
@@ -28045,14 +26231,22 @@
   },
   "211512810": {
    "mmsi": "211512810",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:31:58+00:00",
+     "from": "계류(접안)",
+     "to": "항해 중",
+     "to_code": 0,
+     "port": "로테르담항"
+    }
+   ],
    "name": "ZENO",
-   "status": 5,
-   "status_text": "계류(접안)",
-   "lat": 51.94535,
-   "lon": 4.17174,
-   "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:46+00:00",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.93755,
+   "lon": 4.17869,
+   "sog": 1.8,
+   "last_seen_utc": "2026-11-29T12:31:58+00:00",
    "port": "로테르담항"
   },
   "244730196": {
@@ -28100,14 +26294,22 @@
   },
   "636023321": {
    "mmsi": "636023321",
-   "events": [],
+   "events": [
+    {
+     "time_utc": "2026-11-29T12:30:36+00:00",
+     "from": "항해 중",
+     "to": "묘박(정박지 대기)",
+     "to_code": 1,
+     "port": "싱가포르항"
+    }
+   ],
    "name": "CENTURY BEIJING",
-   "status": 0,
-   "status_text": "항해 중",
-   "lat": 1.2614,
-   "lon": 103.97691,
-   "sog": 3.2,
-   "last_seen_utc": "2026-11-29T03:16:50+00:00",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.29187,
+   "lon": 104.0054,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:30:36+00:00",
    "port": "싱가포르항"
   },
   "219278000": {
@@ -28124,10 +26326,10 @@
    "name": "FREIENSTEIN",
    "status": 5,
    "status_text": "계류(접안)",
-   "lat": 51.94208,
-   "lon": 4.03266,
+   "lat": 51.95795,
+   "lon": 4.00809,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:16:51+00:00",
+   "last_seen_utc": "2026-11-29T12:31:49+00:00",
    "port": "로테르담항"
   },
   "211417420": {
@@ -28273,7 +26475,14 @@
    "events": [],
    "name": "PROVIDENTIA",
    "ship_type": 79,
-   "destination": "0"
+   "destination": "0",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.94084,
+   "lon": 4.03231,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:47+00:00",
+   "port": "로테르담항"
   },
   "244620889": {
    "mmsi": "244620889",
@@ -28301,10 +26510,12 @@
    "status": 0,
    "status_text": "항해 중",
    "lat": 51.89213,
-   "lon": 4.30112,
+   "lon": 4.30115,
    "sog": 0,
-   "last_seen_utc": "2026-11-29T03:17:16+00:00",
-   "port": "로테르담항"
+   "last_seen_utc": "2026-11-29T12:30:26+00:00",
+   "port": "로테르담항",
+   "ship_type": 52,
+   "imo": 9541681
   },
   "248288000": {
    "mmsi": "248288000",
@@ -28367,6 +26578,1101 @@
    "sog": 4.7,
    "last_seen_utc": "2026-11-29T03:17:27+00:00",
    "port": "로테르담항"
+  },
+  "636020393": {
+   "mmsi": "636020393",
+   "events": [],
+   "name": "YOHO",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.25913,
+   "lon": 104.00312,
+   "sog": 9.7,
+   "last_seen_utc": "2026-11-29T12:29:55+00:00",
+   "port": "싱가포르항"
+  },
+  "244660390": {
+   "mmsi": "244660390",
+   "events": [],
+   "name": "LAHRINGEN",
+   "ship_type": 99,
+   "destination": "ADAM RDAM",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95812,
+   "lon": 4.04645,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:58+00:00",
+   "port": "로테르담항"
+  },
+  "244082008": {
+   "mmsi": "244082008",
+   "events": [],
+   "name": "TELESTHO",
+   "ship_type": 80,
+   "destination": "ROTTERDAM 2E PETROHA"
+  },
+  "244620937": {
+   "mmsi": "244620937",
+   "events": [],
+   "name": "EXPLORER",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.96815,
+   "lon": 4.08839,
+   "sog": 7.7,
+   "last_seen_utc": "2026-11-29T12:31:08+00:00",
+   "port": "로테르담항"
+  },
+  "566474000": {
+   "mmsi": "566474000",
+   "events": [],
+   "name": "STRAITS ORACLE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.27454,
+   "lon": 103.93332,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:06+00:00",
+   "port": "싱가포르항"
+  },
+  "205542590": {
+   "mmsi": "205542590",
+   "events": [],
+   "name": "MALIA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.92205,
+   "lon": 4.21803,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:06+00:00",
+   "port": "로테르담항",
+   "ship_type": 80,
+   "destination": "EUROPOORT"
+  },
+  "244001909": {
+   "mmsi": "244001909",
+   "events": [],
+   "name": "ESTRELLA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.88477,
+   "lon": 4.29235,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:30:07+00:00",
+   "port": "로테르담항"
+  },
+  "229076000": {
+   "mmsi": "229076000",
+   "events": [],
+   "name": "SERAPHINE",
+   "ship_type": 70,
+   "destination": "NLRTM",
+   "imo": 9889710
+  },
+  "244670063": {
+   "mmsi": "244670063",
+   "events": [],
+   "name": "ATLANTIC PRIDE",
+   "ship_type": 99,
+   "destination": "ROTTERDAM 7E PETROHA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.86329,
+   "lon": 4.33644,
+   "sog": 9.8,
+   "last_seen_utc": "2026-11-29T12:31:28+00:00",
+   "port": "로테르담항"
+  },
+  "477274100": {
+   "mmsi": "477274100",
+   "events": [],
+   "name": "UNIQUE GUARDIAN",
+   "ship_type": 80,
+   "destination": "SG SIN",
+   "imo": 9540821
+  },
+  "244078754": {
+   "mmsi": "244078754",
+   "events": [],
+   "name": "STERN",
+   "ship_type": 79,
+   "destination": "ROTTERDAM",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.88705,
+   "lon": 4.29681,
+   "sog": 7.1,
+   "last_seen_utc": "2026-11-29T12:31:27+00:00",
+   "port": "로테르담항"
+  },
+  "244650571": {
+   "mmsi": "244650571",
+   "events": [],
+   "name": "SCALETTA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.87186,
+   "lon": 4.24571,
+   "sog": 10.2,
+   "last_seen_utc": "2026-11-29T12:32:14+00:00",
+   "port": "로테르담항"
+  },
+  "564601000": {
+   "mmsi": "564601000",
+   "events": [],
+   "name": "CASSIOPEIA V",
+   "ship_type": 33,
+   "destination": "AEW-SG",
+   "imo": 9688453
+  },
+  "538011957": {
+   "mmsi": "538011957",
+   "events": [],
+   "name": "SEA SPIRIT",
+   "ship_type": 70,
+   "destination": "SG SIN",
+   "imo": 9916290
+  },
+  "244780375": {
+   "mmsi": "244780375",
+   "events": [],
+   "name": "LYNX (PILOTS)",
+   "ship_type": 50,
+   "destination": "PILOT BOARDING AREA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.97665,
+   "lon": 4.12548,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:43+00:00",
+   "port": "로테르담항"
+  },
+  "244730150": {
+   "mmsi": "244730150",
+   "events": [],
+   "name": "VINOTRA 10",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.93249,
+   "lon": 4.21862,
+   "sog": 10.7,
+   "last_seen_utc": "2026-11-29T12:30:21+00:00",
+   "port": "로테르담항",
+   "ship_type": 80,
+   "destination": "ESSO BELGIUM ANTWERP"
+  },
+  "205538390": {
+   "mmsi": "205538390",
+   "events": [],
+   "name": "WAGNER",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.89516,
+   "lon": 4.30374,
+   "sog": 8.4,
+   "last_seen_utc": "2026-11-29T12:30:24+00:00",
+   "port": "로테르담항"
+  },
+  "249598000": {
+   "mmsi": "249598000",
+   "events": [],
+   "name": "SELENKA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.8855,
+   "lon": 4.30983,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:25+00:00",
+   "port": "로테르담항"
+  },
+  "370442000": {
+   "mmsi": "370442000",
+   "events": [],
+   "name": "SPIL KARTINI",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.19168,
+   "lon": 103.8462,
+   "sog": 7.9,
+   "last_seen_utc": "2026-11-29T12:30:25+00:00",
+   "port": "싱가포르항"
+  },
+  "525023096": {
+   "mmsi": "525023096",
+   "events": [],
+   "name": "GOLDEN RAIDER",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.26487,
+   "lon": 104.00242,
+   "sog": 24.8,
+   "last_seen_utc": "2026-11-29T12:30:25+00:00",
+   "port": "싱가포르항"
+  },
+  "563882000": {
+   "mmsi": "563882000",
+   "events": [],
+   "name": "MARLIN DUA",
+   "ship_type": 80,
+   "destination": "SINGAPORE-AEBB",
+   "imo": 9675121
+  },
+  "205524290": {
+   "mmsi": "205524290",
+   "events": [],
+   "name": "CAYMAN",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.86677,
+   "lon": 4.29793,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:29+00:00",
+   "port": "로테르담항"
+  },
+  "244660111": {
+   "mmsi": "244660111",
+   "events": [],
+   "name": "VANTAGE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.89405,
+   "lon": 4.311,
+   "sog": 9.4,
+   "last_seen_utc": "2026-11-29T12:32:32+00:00",
+   "port": "로테르담항"
+  },
+  "564884000": {
+   "mmsi": "564884000",
+   "events": [],
+   "name": "JET RAIDER",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.24735,
+   "lon": 103.99903,
+   "sog": 30.1,
+   "last_seen_utc": "2026-11-29T12:30:35+00:00",
+   "port": "싱가포르항"
+  },
+  "563140000": {
+   "mmsi": "563140000",
+   "events": [],
+   "name": "BTS CAMILLA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.24765,
+   "lon": 103.97196,
+   "sog": 8.3,
+   "last_seen_utc": "2026-11-29T12:30:37+00:00",
+   "port": "싱가포르항"
+  },
+  "244378696": {
+   "mmsi": "244378696",
+   "events": [],
+   "name": "LAURENS",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.951,
+   "lon": 4.12484,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:10+00:00",
+   "port": "로테르담항"
+  },
+  "211455300": {
+   "mmsi": "211455300",
+   "events": [],
+   "name": "SCHLOSS MAINAU",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.87813,
+   "lon": 4.25131,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:39+00:00",
+   "port": "로테르담항",
+   "ship_type": 80,
+   "destination": "NLMOE00108CITYX00030"
+  },
+  "538007100": {
+   "mmsi": "538007100",
+   "events": [],
+   "name": "TOMINI DYNASTY",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.28533,
+   "lon": 103.94493,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:40+00:00",
+   "port": "싱가포르항"
+  },
+  "246768000": {
+   "mmsi": "246768000",
+   "events": [],
+   "name": "MERWEDEGRACHT",
+   "ship_type": 70,
+   "destination": "SGSIN",
+   "imo": 9571519
+  },
+  "244994000": {
+   "mmsi": "244994000",
+   "events": [],
+   "name": "BITUMA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.8879,
+   "lon": 4.34498,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:41+00:00",
+   "port": "로테르담항",
+   "ship_type": 80,
+   "destination": "GBGVS>NLRTM",
+   "imo": 9753832
+  },
+  "352003758": {
+   "mmsi": "352003758",
+   "events": [],
+   "name": "KITAKAMI RIVER",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.29096,
+   "lon": 103.97219,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:43+00:00",
+   "port": "싱가포르항"
+  },
+  "511101245": {
+   "mmsi": "511101245",
+   "events": [],
+   "name": "LONDON BAY",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.26238,
+   "lon": 103.89996,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:30:44+00:00",
+   "port": "싱가포르항"
+  },
+  "538010733": {
+   "mmsi": "538010733",
+   "events": [],
+   "name": "SAFEEN STRENGTH",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.25891,
+   "lon": 103.90438,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:30:44+00:00",
+   "port": "싱가포르항"
+  },
+  "563263800": {
+   "mmsi": "563263800",
+   "events": [],
+   "name": "ARTIZEN",
+   "ship_type": 80,
+   "destination": "AEPBC",
+   "imo": 1049132
+  },
+  "267131008": {
+   "mmsi": "267131008",
+   "events": [],
+   "name": "NAJADE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.87484,
+   "lon": 4.32894,
+   "sog": 6.2,
+   "last_seen_utc": "2026-11-29T12:30:47+00:00",
+   "port": "로테르담항"
+  },
+  "211511400": {
+   "mmsi": "211511400",
+   "events": [],
+   "name": "STOLZENECK",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.97744,
+   "lon": 4.02249,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:48+00:00",
+   "port": "로테르담항"
+  },
+  "636027047": {
+   "mmsi": "636027047",
+   "events": [],
+   "name": "MSC TIA V",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.29043,
+   "lon": 103.99854,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:49+00:00",
+   "port": "싱가포르항"
+  },
+  "244670095": {
+   "mmsi": "244670095",
+   "events": [],
+   "name": "ATLANTIC SUPPLIER",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95026,
+   "lon": 4.12747,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:50+00:00",
+   "port": "로테르담항"
+  },
+  "636024623": {
+   "mmsi": "636024623",
+   "events": [],
+   "name": "ANGEL",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95091,
+   "lon": 4.12719,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:30:52+00:00",
+   "port": "로테르담항"
+  },
+  "205290590": {
+   "mmsi": "205290590",
+   "events": [],
+   "name": "CAPIBARA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.8871,
+   "lon": 4.31873,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:30:53+00:00",
+   "port": "로테르담항"
+  },
+  "257643000": {
+   "mmsi": "257643000",
+   "events": [],
+   "name": "KILSTRAUM",
+   "ship_type": 89,
+   "destination": "NORIV",
+   "imo": 9164732
+  },
+  "566612000": {
+   "mmsi": "566612000",
+   "events": [],
+   "name": "SEA ENDURANCE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.26098,
+   "lon": 103.88436,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:01+00:00",
+   "port": "싱가포르항"
+  },
+  "244660220": {
+   "mmsi": "244660220",
+   "events": [],
+   "name": "WEERT",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.87918,
+   "lon": 4.32532,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:02+00:00",
+   "port": "로테르담항"
+  },
+  "255915981": {
+   "mmsi": "255915981",
+   "events": [],
+   "name": "STEN BOTHNIA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.99134,
+   "lon": 3.77862,
+   "sog": 7.8,
+   "last_seen_utc": "2026-11-29T12:31:02+00:00",
+   "port": "로테르담항"
+  },
+  "563257300": {
+   "mmsi": "563257300",
+   "events": [],
+   "name": "KOTA NEKAD",
+   "ship_type": 71,
+   "destination": "VNCLI",
+   "imo": 9390252
+  },
+  "564688000": {
+   "mmsi": "564688000",
+   "events": [],
+   "name": "DESNA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.23314,
+   "lon": 103.87903,
+   "sog": 5.3,
+   "last_seen_utc": "2026-11-29T12:31:03+00:00",
+   "port": "싱가포르항",
+   "ship_type": 80,
+   "destination": "AEPB/AEPC",
+   "imo": 9730191
+  },
+  "574862000": {
+   "mmsi": "574862000",
+   "events": [],
+   "name": "BLUE STAR",
+   "ship_type": 70,
+   "destination": "MY MKZ",
+   "imo": 9543304
+  },
+  "244750303": {
+   "mmsi": "244750303",
+   "events": [],
+   "name": "SABA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.87757,
+   "lon": 4.27611,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:04+00:00",
+   "port": "로테르담항"
+  },
+  "311000319": {
+   "mmsi": "311000319",
+   "events": [],
+   "name": "GENTING DREAM",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.17702,
+   "lon": 103.80154,
+   "sog": 14.2,
+   "last_seen_utc": "2026-11-29T12:31:05+00:00",
+   "port": "싱가포르항"
+  },
+  "563848000": {
+   "mmsi": "563848000",
+   "events": [],
+   "name": "MERLION 28",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.29824,
+   "lon": 103.95009,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:06+00:00",
+   "port": "싱가포르항"
+  },
+  "319156800": {
+   "mmsi": "319156800",
+   "events": [],
+   "name": "BRAVO EUGENIA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.90229,
+   "lon": 4.27225,
+   "sog": 6.4,
+   "last_seen_utc": "2026-11-29T12:32:50+00:00",
+   "port": "로테르담항"
+  },
+  "563086610": {
+   "mmsi": "563086610",
+   "events": [],
+   "name": "CSM HYDRA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.23756,
+   "lon": 103.89413,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:31:09+00:00",
+   "port": "싱가포르항"
+  },
+  "253000075": {
+   "mmsi": "253000075",
+   "events": [],
+   "name": "SNO",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.86541,
+   "lon": 4.30839,
+   "sog": 7.5,
+   "last_seen_utc": "2026-11-29T12:31:10+00:00",
+   "port": "로테르담항"
+  },
+  "565957000": {
+   "mmsi": "565957000",
+   "events": [],
+   "name": "ISANDA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.29259,
+   "lon": 103.94575,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:10+00:00",
+   "port": "싱가포르항"
+  },
+  "563250100": {
+   "mmsi": "563250100",
+   "events": [],
+   "name": "PEARL LAVENDER",
+   "ship_type": 80,
+   "destination": "AEW",
+   "imo": 1015715
+  },
+  "372142000": {
+   "mmsi": "372142000",
+   "events": [],
+   "name": "EMPRESS ZONDA",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.27436,
+   "lon": 103.93336,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:14+00:00",
+   "port": "싱가포르항"
+  },
+  "311000306": {
+   "mmsi": "311000306",
+   "events": [],
+   "name": "ALFA BALTICA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.95813,
+   "lon": 4.14095,
+   "sog": 8.2,
+   "last_seen_utc": "2026-11-29T12:31:17+00:00",
+   "port": "로테르담항"
+  },
+  "244022677": {
+   "mmsi": "244022677",
+   "events": [],
+   "name": "SORRENTO",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.96799,
+   "lon": 4.03877,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:22+00:00",
+   "port": "로테르담항",
+   "ship_type": 79,
+   "destination": "ROTTERDAM PRINSES AM"
+  },
+  "563084860": {
+   "mmsi": "563084860",
+   "events": [],
+   "name": "CSM WYVERN",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.29378,
+   "lon": 103.96097,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:23+00:00",
+   "port": "싱가포르항"
+  },
+  "636018702": {
+   "mmsi": "636018702",
+   "events": [],
+   "name": "ATLANTA EXPRESS",
+   "ship_type": 74,
+   "destination": "NLRTM",
+   "imo": 9667162
+  },
+  "538009624": {
+   "mmsi": "538009624",
+   "events": [],
+   "name": "LADY JANE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.24315,
+   "lon": 103.94715,
+   "sog": 8.1,
+   "last_seen_utc": "2026-11-29T12:31:28+00:00",
+   "port": "싱가포르항"
+  },
+  "244670421": {
+   "mmsi": "244670421",
+   "events": [],
+   "name": "MISSION",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.93951,
+   "lon": 4.06142,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:28+00:00",
+   "port": "로테르담항"
+  },
+  "352005418": {
+   "mmsi": "352005418",
+   "events": [],
+   "name": "V LYRA",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.2761,
+   "lon": 103.8904,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:31:33+00:00",
+   "port": "싱가포르항"
+  },
+  "205260390": {
+   "mmsi": "205260390",
+   "events": [],
+   "name": "COSMOS",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.86614,
+   "lon": 4.31067,
+   "sog": 8.7,
+   "last_seen_utc": "2026-11-29T12:31:36+00:00",
+   "port": "로테르담항"
+  },
+  "563036640": {
+   "mmsi": "563036640",
+   "events": [],
+   "name": "PILOT GP03",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.26668,
+   "lon": 103.90571,
+   "sog": 21,
+   "last_seen_utc": "2026-11-29T12:31:38+00:00",
+   "port": "싱가포르항"
+  },
+  "244030198": {
+   "mmsi": "244030198",
+   "events": [],
+   "name": "IVERNIA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.93759,
+   "lon": 4.03533,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:39+00:00",
+   "port": "로테르담항"
+  },
+  "636019156": {
+   "mmsi": "636019156",
+   "events": [],
+   "name": "DELOS",
+   "ship_type": 80,
+   "destination": "SG PEBGC",
+   "imo": 9844851
+  },
+  "431678000": {
+   "mmsi": "431678000",
+   "events": [],
+   "name": "TAISEI MARU NO.24",
+   "ship_type": 70,
+   "destination": "SINGAPORE",
+   "imo": 9086758
+  },
+  "244243240": {
+   "mmsi": "244243240",
+   "events": [],
+   "name": "MONIQUE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.89787,
+   "lon": 4.22742,
+   "sog": 7.1,
+   "last_seen_utc": "2026-11-29T12:31:42+00:00",
+   "port": "로테르담항"
+  },
+  "244010910": {
+   "mmsi": "244010910",
+   "events": [],
+   "name": "CLEAN SEAS 1",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.88417,
+   "lon": 4.23593,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:46+00:00",
+   "port": "로테르담항"
+  },
+  "277586000": {
+   "mmsi": "277586000",
+   "events": [],
+   "name": "BALLATA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95478,
+   "lon": 3.9943,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:51+00:00",
+   "port": "로테르담항"
+  },
+  "525110305": {
+   "mmsi": "525110305",
+   "events": [],
+   "name": "LCT ANTARA 03",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.18948,
+   "lon": 103.98353,
+   "sog": 0.2,
+   "last_seen_utc": "2026-11-29T12:31:54+00:00",
+   "port": "싱가포르항"
+  },
+  "477015400": {
+   "mmsi": "477015400",
+   "events": [],
+   "name": "OOCL PORTUGAL",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.97603,
+   "lon": 4.02826,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:31:54+00:00",
+   "port": "로테르담항",
+   "ship_type": 71,
+   "destination": "NLRTM",
+   "imo": 9922615
+  },
+  "244690099": {
+   "mmsi": "244690099",
+   "events": [],
+   "name": "ELJA",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 51.93767,
+   "lon": 4.10485,
+   "sog": 9.3,
+   "last_seen_utc": "2026-11-29T12:32:03+00:00",
+   "port": "로테르담항"
+  },
+  "241198000": {
+   "mmsi": "241198000",
+   "events": [],
+   "name": "MARAN TRUST",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.26725,
+   "lon": 104.06738,
+   "sog": 12.3,
+   "last_seen_utc": "2026-11-29T12:32:12+00:00",
+   "port": "싱가포르항"
+  },
+  "244770829": {
+   "mmsi": "244770829",
+   "events": [],
+   "name": "INTERLUDE",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.90806,
+   "lon": 4.34466,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:15+00:00",
+   "port": "로테르담항"
+  },
+  "636022451": {
+   "mmsi": "636022451",
+   "events": [],
+   "name": "MSC MARTINA MARIA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 1.25426,
+   "lon": 103.62712,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:20+00:00",
+   "port": "싱가포르항"
+  },
+  "564885000": {
+   "mmsi": "564885000",
+   "events": [],
+   "name": "OCEAN FLYTE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.2622,
+   "lon": 103.8195,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:20+00:00",
+   "port": "싱가포르항"
+  },
+  "352005699": {
+   "mmsi": "352005699",
+   "events": [],
+   "name": "MAKARIOS",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.26537,
+   "lon": 103.99016,
+   "sog": 6.4,
+   "last_seen_utc": "2026-11-29T12:32:23+00:00",
+   "port": "싱가포르항"
+  },
+  "215933000": {
+   "mmsi": "215933000",
+   "events": [],
+   "name": "EUROCHAMPION",
+   "ship_type": 80,
+   "destination": "NLRTM",
+   "imo": 9895903
+  },
+  "563215500": {
+   "mmsi": "563215500",
+   "events": [],
+   "name": "ZEVIROUS",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.2641,
+   "lon": 103.83577,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:30+00:00",
+   "port": "싱가포르항"
+  },
+  "244029543": {
+   "mmsi": "244029543",
+   "events": [],
+   "name": "VAARWEL",
+   "ship_type": 90,
+   "destination": "PRIVE"
+  },
+  "563267500": {
+   "mmsi": "563267500",
+   "events": [],
+   "name": "PEARL LEGEND",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.27968,
+   "lon": 103.9747,
+   "sog": 9.2,
+   "last_seen_utc": "2026-11-29T12:32:32+00:00",
+   "port": "싱가포르항"
+  },
+  "566849000": {
+   "mmsi": "566849000",
+   "events": [],
+   "name": "RESILIENCE",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.29346,
+   "lon": 103.93603,
+   "sog": 0.3,
+   "last_seen_utc": "2026-11-29T12:32:34+00:00",
+   "port": "싱가포르항"
+  },
+  "236112740": {
+   "mmsi": "236112740",
+   "events": [],
+   "name": "HEINRICH",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.91738,
+   "lon": 4.21536,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:35+00:00",
+   "port": "로테르담항"
+  },
+  "566724000": {
+   "mmsi": "566724000",
+   "events": [],
+   "name": "MERLION 25",
+   "ship_type": 80,
+   "destination": "AEPB",
+   "imo": 9537202
+  },
+  "636021448": {
+   "mmsi": "636021448",
+   "events": [],
+   "name": "MSC LONG BEACH VI",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.27553,
+   "lon": 103.90472,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:35+00:00",
+   "port": "싱가포르항"
+  },
+  "244670098": {
+   "mmsi": "244670098",
+   "events": [],
+   "name": "MAXIMA",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.95681,
+   "lon": 4.14791,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:37+00:00",
+   "port": "로테르담항"
+  },
+  "211123690": {
+   "mmsi": "211123690",
+   "events": [],
+   "name": "VESPUCCI",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.87288,
+   "lon": 4.30992,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:39+00:00",
+   "port": "로테르담항"
+  },
+  "566828000": {
+   "mmsi": "566828000",
+   "events": [],
+   "name": "WAN HAI 515",
+   "status": 0,
+   "status_text": "항해 중",
+   "lat": 1.24385,
+   "lon": 104.01536,
+   "sog": 12.1,
+   "last_seen_utc": "2026-11-29T12:32:40+00:00",
+   "port": "싱가포르항"
+  },
+  "367535950": {
+   "mmsi": "367535950",
+   "events": [],
+   "name": "OCEAN GIANT",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.26509,
+   "lon": 103.8817,
+   "sog": 0.1,
+   "last_seen_utc": "2026-11-29T12:32:40+00:00",
+   "port": "싱가포르항"
+  },
+  "211511740": {
+   "mmsi": "211511740",
+   "events": [],
+   "name": "TILL BENELUX",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.94485,
+   "lon": 4.04863,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:45+00:00",
+   "port": "로테르담항"
+  },
+  "305717000": {
+   "mmsi": "305717000",
+   "events": [],
+   "name": "BBC AMBER",
+   "status": 1,
+   "status_text": "묘박(정박지 대기)",
+   "lat": 1.26067,
+   "lon": 103.88063,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:45+00:00",
+   "port": "싱가포르항"
+  },
+  "241393000": {
+   "mmsi": "241393000",
+   "events": [],
+   "name": "MARAN TAURUS",
+   "ship_type": 80,
+   "destination": "SG SIN",
+   "imo": 9519494
+  },
+  "211303380": {
+   "mmsi": "211303380",
+   "events": [],
+   "name": "VAN GOGH",
+   "status": 5,
+   "status_text": "계류(접안)",
+   "lat": 51.88194,
+   "lon": 4.27813,
+   "sog": 0,
+   "last_seen_utc": "2026-11-29T12:32:50+00:00",
+   "port": "로테르담항"
+  },
+  "255804590": {
+   "mmsi": "255804590",
+   "events": [],
+   "name": "BG GREEN",
+   "ship_type": 70,
+   "destination": "NL RTM",
+   "imo": 9964613
   }
  }
 }
